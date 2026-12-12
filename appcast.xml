@@ -2,6 +2,211 @@
     <channel>
         <title>Thaw</title>
         <item>
+            <title>3.0.0</title>
+            <pubDate>Sat, 12 Dec 2026 01:56:14 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0</link>
+            <sparkle:version>132</sparkle:version>
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>macOS 27 only · Build 132</strong></p>
+<p>Thaw 3 is Thaw rebuilt for macOS 27. On macOS 27, Apple's own menu bar process draws every item, so Thaw now hides and orders items the way macOS does: a reorder lands in under a second, and Thaw never takes over your pointer. Layout gets its own window and undo for every edit. Wi-Fi, Bluetooth, Sound and Apple's other items can become Thaw items you can move and hide. Search is now Floe's launcher, and Settings is rebuilt. It took 28 builds to get here: 19 alphas from September, seven betas and two release candidates. Most fixes came from your reports and logs.</p>
+<p>Everything from Thaw 2.1 is here too: groups, spacers, Zen Mode, Simple Mode, profiles for displays, Spaces and Focus, triggers and scripts.</p>
+<p>After you update:</p>
+<ol>
+<li>Thaw 3 needs macOS 27, and runs best on macOS 27.2 or later. On macOS 15 or 26, stay on Thaw 2. The <code class="notranslate">thaw</code> and <code class="notranslate">thaw@beta</code> Homebrew casks now install Thaw 3, so switch to <code class="notranslate">thaw-app/tap/thaw@2</code>, or <code class="notranslate">thaw-app/tap/thaw@2-beta</code> on macOS 15. See <a href="https://github.com/thaw-app/Thaw/blob/development/docs/VERSIONS.md">Versions and update channels</a>.</li>
+<li>Your profiles, layouts, shortcuts and menu bar look carry over from Thaw 2. Layouts saved on macOS 26 are matched again on macOS 27.</li>
+<li>Thaw asks for one new permission, <strong>Menu Bar Layout Access</strong>, next to Accessibility. It lets Thaw read and update the order macOS saves for your menu bar items. Screen Recording stays optional.</li>
+<li>Pick a hiding method in <strong>Settings › Layout › Options</strong>. <strong>Native</strong> hides apps the way System Settings › Menu Bar does, and keeps Live Activities and Apple's own items on the bar. <strong>Full</strong> hides everything in a hidden section.</li>
+<li>Press <strong>Capture Hidden Items</strong> in Layout to give your hidden items their pictures.</li>
+<li>If something looks wrong, check <a href="https://github.com/thaw-app/Thaw/blob/development/FREQUENT_ISSUES.md#known-macos-27-limitations">Known macOS 27 limitations</a> first, then <a href="https://github.com/thaw-app/Thaw/issues/new/choose">open an issue</a>.</li>
+</ol>
+<div class="markdown-alert markdown-alert-tip"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-light-bulb mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p><p>More from the Thaw team: <a href="https://www.getthaw.app/punkto" rel="nofollow">Punkto</a> is Thaw at its smallest, one menu bar item that hides the apps you choose, and <a href="https://www.getthaw.app/floe" rel="nofollow">Floe</a> is a launcher.</p>
+</div>
+<p>Thaw 3.1 is already in the works. Help shape it in the <a href="https://github.com/thaw-app/Thaw/issues?q=is%3Aissue%20is%3Aopen%20type%3AFeature">feature requests</a> on GitHub.</p>
+<h3>New</h3>
+<h4>Layout</h4>
+<ul>
+<li><strong>Pop Out Editor opens Layout in its own window,</strong> with every item in a list, a filter, an item editor and full keyboard control.</li>
+<li><strong>⌘Z undoes every Layout edit,</strong> including drags, groups, Move to and Move All.</li>
+<li><strong>Select several items</strong> with ⌘-click or ⇧-click, then drag them or move them together from their menu.</li>
+<li><strong>Layout works from the keyboard,</strong> and VoiceOver announces every move.</li>
+<li><strong>A group can show as a folder,</strong> with its own icon and color.</li>
+<li><strong>Choose Icon… gives any item an icon of your own,</strong> from the app or from a file. Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Snowman833/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Snowman833">@Snowman833</a> in <a href="https://github.com/thaw-app/Thaw/issues/912" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/912/hovercard">#912</a>.</li>
+<li><strong>Every item has its own "Show name and details on hover" switch.</strong> Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/vdpenaranda/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/vdpenaranda">@vdpenaranda</a> in <a href="https://github.com/thaw-app/Thaw/issues/1727" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1727/hovercard">#1727</a>.</li>
+<li><strong>Section dividers can be a line, a dot, a slash or an image you choose.</strong></li>
+<li><strong>Capture Hidden Items takes the pictures of your Hidden and Always Hidden items.</strong> Prompted by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Zorgatone/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Zorgatone">@Zorgatone</a> in <a href="https://github.com/thaw-app/Thaw/issues/1437" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1437/hovercard">#1437</a>.</li>
+<li><strong>Layout warns when items don't fit, when macOS hides Focus, or when macOS leaves a Visible item off a menu bar that has room,</strong> and offers a fix. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JosefGvirt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JosefGvirt">@JosefGvirt</a> in <a href="https://github.com/thaw-app/Thaw/issues/1477" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1477/hovercard">#1477</a>.</li>
+<li><strong>On a MacBook with a notch, Layout names the items the notch covers</strong> and moves them to Hidden in one click.</li>
+<li><strong>Layout lists what macOS 27 doesn't let Thaw do,</strong> under Known macOS 27 limitations.</li>
+<li><strong>The trackpad taps</strong> when a drag crosses into another section or lands, and when a slider reaches its default.</li>
+</ul>
+<h4>Hiding</h4>
+<ul>
+<li><strong>Two hiding methods:</strong> Native hides apps the way System Settings › Menu Bar does, and Full hides everything in a hidden section, the Clock and Control Center included. Prompted by Probert on Discord.</li>
+<li><strong>The Swap Bar trades your shown and hidden items</strong> with one press, from Thaw's menu, a shortcut or Shortcuts.</li>
+<li><strong>A click on Thaw's icon can swap Visible and Hidden</strong> instead of showing hidden items, if you turn it on.</li>
+<li><strong>Show on hover works on Thaw's icon too.</strong> Suggested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/daniilsys/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/daniilsys">@daniilsys</a> in <a href="https://github.com/thaw-app/Thaw/issues/1431" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1431/hovercard">#1431</a>.</li>
+<li><strong>Hide items again is one choice:</strong> never, when you click elsewhere, when you switch apps, or after a delay.</li>
+<li><strong>Wide displays keep hidden items in the menu bar</strong> on any display at least as wide as you choose.</li>
+<li><strong>Thaw's menu shows how many items each section holds.</strong></li>
+</ul>
+<h4>Control Center items</h4>
+<ul>
+<li><strong>Replace Control Center items swaps Focus, AirDrop, Now Playing, Fast User Switching, Time Machine, the Input menu, Wi-Fi, Bluetooth and Sound for Thaw items you can move and hide.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nullsin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nullsin">@nullsin</a> in <a href="https://github.com/thaw-app/Thaw/issues/1153" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1153/hovercard">#1153</a> and <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jmstacey/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jmstacey">@jmstacey</a> in <a href="https://github.com/thaw-app/Thaw/issues/1124" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1124/hovercard">#1124</a>.</li>
+<li><strong>The Wi-Fi, Bluetooth and Sound replacements open panels like Control Center's.</strong></li>
+<li><strong>When a monitor plays your sound over HDMI or DisplayPort, the Sound replacement sets the monitor's own volume.</strong></li>
+<li><strong>The Time Machine replacement spins during a backup</strong> and can stay out of the menu bar until one starts. Suggested by jak1mo on Discord.</li>
+</ul>
+<h4>Thaw Bar</h4>
+<ul>
+<li><strong>The Thaw Bar has its own settings page</strong> with a live preview.</li>
+<li><strong>Item size, Item spacing and Trim space around items</strong> set how the Thaw Bar lays out its items. Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mannycastaneda/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mannycastaneda">@mannycastaneda</a> in <a href="https://github.com/thaw-app/Thaw/issues/1388" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1388/hovercard">#1388</a>. Spacing and trimming by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1737" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1737/hovercard">#1737</a>.</li>
+<li><strong>The Thaw Bar works from the keyboard:</strong> open it with its shortcut, move with the arrow keys, and press Return or Space to click. VoiceOver reads each item as you move to it.</li>
+<li><strong>The Thaw Bar's look has a Corners slider,</strong> from square to round.</li>
+<li><strong>A hidden item you click opens its menu under its own icon in the menu bar,</strong> and a right click opens the menu without showing the item when the app allows it.</li>
+</ul>
+<h4>Search</h4>
+<ul>
+<li><strong>Search is Floe's launcher,</strong> grouped by section in an Extended or Compact layout, and takes its look from your menu bar.</li>
+<li><strong>Search can rename and move items</strong> from the keyboard.</li>
+<li><strong>A shortcut opens an item by its first letter.</strong></li>
+<li><strong>A click on Thaw's icon can open search</strong> instead of showing hidden items, if you turn it on. Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/darkdreamingdan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/darkdreamingdan">@darkdreamingdan</a> in <a href="https://github.com/thaw-app/Thaw/issues/1833" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1833/hovercard">#1833</a>.</li>
+</ul>
+<h4>Modules</h4>
+<ul>
+<li><strong>Modules switches Scripts, Triggers and Widgets on and off,</strong> and a module that's off doesn't run.</li>
+<li><strong>Widgets builds your own menu bar icon</strong> with live readings for battery, Wi-Fi, volume, CPU and Bluetooth audio, adapted from <a href="https://github.com/mackid1993/Barometer">Barometer</a> by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mackid1993/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mackid1993">@mackid1993</a>. Suggested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/joaofrgomes/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/joaofrgomes">@joaofrgomes</a> in <a href="https://github.com/thaw-app/Thaw/issues/1378" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1378/hovercard">#1378</a>.</li>
+</ul>
+<h4>Profiles and Spaces</h4>
+<ul>
+<li><strong>A profile can keep your layout changes and apply again when Thaw starts.</strong> Suggested by Keylag.</li>
+<li><strong>A profile shows what applying it would change,</strong> with pictures of your items, before you apply it.</li>
+<li><strong>⌘Z undoes creating, duplicating, renaming, deleting and saving profiles.</strong></li>
+<li><strong>Displays can show the current Space in the menu bar.</strong></li>
+<li><strong>A Template tab sets the Thaw Bar and spacing for displays you connect later.</strong></li>
+</ul>
+<h4>Appearance</h4>
+<ul>
+<li><strong>More glass finishes,</strong> including Liquid Glass with Edge, Sheer, Dim, Invert and Dynamic Glass.</li>
+<li><strong>Match System follows Liquid Glass in System Settings › Appearance,</strong> and Accent follows your accent color.</li>
+<li><strong>Adaptive Gradient tints the menu bar</strong> with the two main colors of your wallpaper.</li>
+<li><strong>A slider sets a gradient's angle.</strong> Suggested by Danilo Carvalho on Discord.</li>
+<li><strong>Dashed and dotted borders, a Corners slider for the shape, and rounded screen corners.</strong></li>
+<li><strong>The look can stay on the built-in display,</strong> so other displays keep the standard menu bar. Requested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/dreambe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dreambe">@dreambe</a> in <a href="https://github.com/thaw-app/Thaw/issues/1830" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1830/hovercard">#1830</a>.</li>
+<li><strong>A Settings theme of System, Light, Dark or Black,</strong> where Black suits OLED displays.</li>
+</ul>
+<h4>Automation</h4>
+<ul>
+<li><strong>Shortcuts, Spotlight and Control Center controls can open an item's menu, show hidden items, toggle Zen Mode and apply a profile.</strong></li>
+<li><strong><code class="notranslate">thaw://move-item</code> moves items between sections,</strong> as a drop in Layout does, for apps you approve.</li>
+<li><strong>Launchers can open menu bar items and apply profiles,</strong> and Floe works without setup.</li>
+<li><strong>Another app can show the Thaw Bar's items, open them and take their pictures</strong> through <code class="notranslate">thaw://</code> links.</li>
+<li><strong><code class="notranslate">thawctl</code> drives Thaw from Terminal.</strong></li>
+</ul>
+<h4>Settings and help</h4>
+<ul>
+<li><strong>Settings is rebuilt</strong> on <a href="https://github.com/thaw-app/ThawUI">ThawUI</a>, with a new sidebar, tabs on the longer pages, and search that goes straight to the row.</li>
+<li><strong>The welcome is shorter,</strong> a first launch starts in Simple Mode, and every permission is in one list.</li>
+<li><strong>Privacy shows what Thaw reads from the screen</strong> and lets you turn off each network connection.</li>
+<li><strong>Restart Menu Bar and Restore Missing Items in Troubleshooting</strong> fix a stuck menu bar without losing your layout.</li>
+<li><strong>Export Logs zips your logs and capture samples</strong> for a bug report.</li>
+<li><strong>What's New opens an update's notes before you install it.</strong></li>
+<li><strong>Settings rows slide into place, small buttons highlight under the pointer,</strong> and applying a profile or capturing hidden items shows a spinner.</li>
+<li><strong>VoiceOver names Thaw's icon and its section dividers.</strong> <a href="https://github.com/thaw-app/Thaw/blob/development/ACCESSIBILITY.md">Accessibility</a> says what works with VoiceOver, Voice Control and the keyboard, and how to report what doesn't.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>Thaw uses less memory and power,</strong> and reads a busy menu bar faster. With help from <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/doxncwfn/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/doxncwfn">@doxncwfn</a> in <a href="https://github.com/thaw-app/Thaw/pull/1599" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1599/hovercard">#1599</a> and <a href="https://github.com/thaw-app/Thaw/pull/1600" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1600/hovercard">#1600</a>.</li>
+<li><strong>Thaw no longer moves your pointer to reorder the menu bar.</strong></li>
+<li><strong>Manual arrangement leaves the order entirely to you.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nullsin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nullsin">@nullsin</a> and <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/1Hendrix/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/1Hendrix">@1Hendrix</a> in <a href="https://github.com/thaw-app/Thaw/issues/1092" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1092/hovercard">#1092</a>.</li>
+<li><strong>Thaw takes pictures of hidden items only when you press Capture Hidden Items,</strong> or when an approved app asks for them. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alexbuildsthings/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alexbuildsthings">@alexbuildsthings</a> in <a href="https://github.com/thaw-app/Thaw/issues/1534" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1534/hovercard">#1534</a>.</li>
+<li><strong>The sections are called Visible, Hidden and Always Hidden everywhere.</strong></li>
+<li><strong>Layout shows one list at a time,</strong> under the Options, Groups, Spacers and Apple's Items tabs. Suggested by Keylag.</li>
+<li><strong>Shortcuts, Thaw Bar, Displays and Troubleshooting have tabs.</strong></li>
+<li><strong>Automatic updates is one choice:</strong> Off, Check only, or Check and download.</li>
+<li><strong>The Nightly update channel is called Alpha.</strong></li>
+<li><strong>Thaw has a gold app icon and accent color,</strong> and a dark icon in dark mode, as in Thaw 2.</li>
+<li><strong>Profiles shows one profile at a time,</strong> and switching profiles by display or Space lives there.</li>
+<li><strong>An imported profile's scripts stay off until you turn them on.</strong></li>
+<li><strong>Applying a profile no longer restarts menu bar apps without asking,</strong> and connecting a display no longer restarts them at all.</li>
+<li><strong>Launch at login uses macOS's own login items.</strong></li>
+<li><strong>thaw:// links answer only the app that asked,</strong> and more actions need an app you approved.</li>
+<li><strong>French, Russian, and Simplified and Traditional Chinese cover about three quarters of Thaw 3,</strong> up from about a fifth. The other 15 languages now cover about a quarter, and you can help translate them on <a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a>.</li>
+</ul>
+<h3>Known issues</h3>
+<ul>
+<li><strong>macOS 27 hides an app's items together,</strong> so keep all of an app's items in one section. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Vicjjh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Vicjjh">@Vicjjh</a> in <a href="https://github.com/thaw-app/Thaw/issues/1125" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1125/hovercard">#1125</a>.</li>
+<li><strong>Each app pads its own items,</strong> so spacing can look uneven. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/woofingcough/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/woofingcough">@woofingcough</a> in <a href="https://github.com/thaw-app/Thaw/issues/1126" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1126/hovercard">#1126</a>.</li>
+<li><strong>macOS keeps the Clock and Control Center at the right end of the menu bar,</strong> and leaves the Game Mode indicator on the bar.</li>
+<li><strong>With Native hiding, Zoom and other apps without an entry in System Settings › Menu Bar stay on the bar.</strong></li>
+<li><strong>On macOS 27.0.1, full-screen video and ⌘-dragging the recording indicators can break the menu bar,</strong> which macOS 27.2 fixes. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/deadcoder0904/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/deadcoder0904">@deadcoder0904</a> in <a href="https://github.com/thaw-app/Thaw/issues/1404" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1404/hovercard">#1404</a> and by Keylag on Discord.</li>
+<li><strong>Text that isn't translated yet shows in English.</strong> New translations arrive with each update, such as 3.0.1.</li>
+</ul>
+<p>The full list is in <a href="https://github.com/thaw-app/Thaw/blob/development/FREQUENT_ISSUES.md#known-macos-27-limitations">Known macOS 27 limitations</a>.</p>
+<h3>Thanks</h3>
+<p>Thaw 3.0.0 was built by René Jiménez (<a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/diazdesandi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/diazdesandi">@diazdesandi</a>), Camille Guillory (<a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/camguillory/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/camguillory">@camguillory</a>), Zachary Aflalo (<a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a>), Toni Förster (<a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/stonerl/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/stonerl">@stonerl</a>) and Alvie Stoddard (<a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alvst/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alvst">@alvst</a>), with code from:</p>
+<ul>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/elior-esh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/elior-esh">@elior-esh</a> wrote tests for Settings, Profiles and the item model, split the move code into smaller parts that tests can reach, ran the packages' own tests and the fuzz harness in CI, documented every <code class="notranslate">thaw://</code> action and setting, added Xcode previews to the Tools pages and to ThawUI's controls, and stopped a windowless click from counting as a click on Thaw's icon.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> kept hidden items' pictures up to date and in the Thaw Bar when their app restarts, made hidden items open reliably, kept your menu bar spacing when a profile applies, kept a locally built Thaw running after its Focus filter runs, brought back Thaw Bar spacing, and kept tests off your Mac's real menu bar spacing.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pengusto/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pengusto">@pengusto</a> made Return search for what you typed and ⌘Z undo typing first, made the capture inspector translatable, and synced the string catalog.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/doublezz10/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/doublezz10">@doublezz10</a> kept a rename going on a repeated ⌘E, kept the Always Hidden bar controls usable, and added and documented isolated previews.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/doxncwfn/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/doxncwfn">@doxncwfn</a> cut memory use in Thaw's polling loops and made menu bar panels load only when needed.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/WGlegola/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/WGlegola">@WGlegola</a> added the Displays previews and moved the unpark decisions into code that tests can reach.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mithulpranav24012008/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mithulpranav24012008">@mithulpranav24012008</a> added the General previews and fixed a link in the architecture docs.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yatping/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yatping">@yatping</a> wrote tests for the capture inspector, the hiding picker and the Spaces controls in Settings.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alox92/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alox92">@alox92</a> spaced Thaw Bar icons by what they draw, and made a timed-out script stop the command it was running.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/sayborok/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/sayborok">@sayborok</a> taught the fuzz harness the Capture Hidden Items link and cleaned up Punkto's test defaults.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/EvanProgramming/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/EvanProgramming">@EvanProgramming</a> made Thaw and its capture helper check each other in builds without a signing team.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nahuelcamillo/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nahuelcamillo">@nahuelcamillo</a> matched the Mac App Store version of iStat Menus.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/chaitanya-mutyala-git/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/chaitanya-mutyala-git">@chaitanya-mutyala-git</a> kept the iStat Menus clock in its saved section.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Mujun05/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Mujun05">@Mujun05</a> recovered a partly read item list and kept chat apps recognized when their titles show unread counts.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jiayuqi7813/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jiayuqi7813">@jiayuqi7813</a> fixed the Thaw Bar's icon tint when it opens on another display.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/dmisgano99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dmisgano99">@dmisgano99</a> made the clock open Notification Center in full screen on a MacBook with a notch.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/cnicc/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/cnicc">@cnicc</a> made Thaw show a hidden item before pressing it, so the menu bar can hide again.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/django23/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/django23">@django23</a> kept "Don't ask again" when you cancel the spacing prompt.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/malash/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/malash">@malash</a> made Thaw respect each display's always-show setting, and added the switches for the Thaw Bar and for double-clicking Thaw's icon.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/SakuraWang6/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/SakuraWang6">@SakuraWang6</a> made section names translate the same way everywhere.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ElonJask/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ElonJask">@ElonJask</a> added "Hide Dock icon when toggling the menu bar".</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jon-hotaisle/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jon-hotaisle">@jon-hotaisle</a> gave the All Settings button more room.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/amanthanvi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/amanthanvi">@amanthanvi</a> stopped ThawUI's HUD capsule from resizing its own panel.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/fatmmouse/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/fatmmouse">@fatmmouse</a> explained how to reach Settings when Thaw's icon is missing.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/NginxL/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/NginxL">@NginxL</a> brought the shortcut and launcher docs up to date, and stopped a closed Thaw Bar from closing again when you switch Spaces or displays.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/rafabittt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/rafabittt">@rafabittt</a> removed two unused parameters from the move code and grouped the layout wait's clock.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/stanleyswiss/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/stanleyswiss">@stanleyswiss</a> kept Outlook's menu bar item as one item, so each new meeting no longer leaves another copy of its icon in Hidden.</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/EncodeTS/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/EncodeTS">@EncodeTS</a> fixed a crash after long use, when macOS sends many Space changes.</li>
+<li>@oops-ai stopped Thaw from counting a menu bar restore after the item manager is gone.</li>
+<li>@xandev641 lined up ThawAutomation's dependency versions with the app's.</li>
+</ul>
+<p>and reports, ideas, logs and testing from</p>
+<p><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/1Hendrix/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/1Hendrix">@1Hendrix</a> · @abominateryan · @afrazkhan · @albertomalossi · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alexbuildsthings/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alexbuildsthings">@alexbuildsthings</a> · @amour86 · @apaeffgen · @AuthorProxy · @berters · @Bluto-Nixon · @bondskin · @bortolatto-creator · @BrookZeng2023 · @BruceInLouisville · @BryanWall · @ByronScottJones · @Chamiu · @colemickens · @cookie-drummer · @CoolJosh0221 · @crimsonsunset · @d5tkshfbzd-hash · @Dahu-l-Arthropode · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/daniilsys/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/daniilsys">@daniilsys</a> · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/darkdreamingdan/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/darkdreamingdan">@darkdreamingdan</a> · @daschles · @davehealy · @davidcelis · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/deadcoder0904/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/deadcoder0904">@deadcoder0904</a> · @dev-kaj223 · @djbclark · @Dominik-esb · @DoNotResuscitate · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/dreambe/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dreambe">@dreambe</a> · @edhinnig · @eisaias2000 · @elrazez · @emaba · @emile-lala · @esimioni · @etibes303 · @exchgr · @fateoffuriou · @felixkaiser · @fishcharlie · @flwrenn · @frederiknolte · @gdellag · @gigecogary · @gmedicina · @gullevek · @gzebadua · @hamishC0 · @HarishRaj10644 · @hawartens · @ifangxiang · @imquangdang · @infinityrbx · @iWockstar · @JackCosta2612 · @jaimefordham · @jasonericsiegel · @javierrr-ho · @jimbobbibong-max · @JMoVS · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jmstacey/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jmstacey">@jmstacey</a> · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/joaofrgomes/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/joaofrgomes">@joaofrgomes</a> · @JorgeCS99 · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JosefGvirt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JosefGvirt">@JosefGvirt</a> · @JoySan0704 · @jpotisch · @Kodiak-01 · @ksinan647 · @kxxc · @KyNorthstar · @lam1011 · @lathe-agent-oa · @ldjessee-code · @ldngoc-misa · @learnerLj · @leo1oel · @llimllib · @lucifercraig12345-create · @lyramsr · @Macador · @macdaddy1944 · @Macusercom · @majn4-hub · @ManiForoughi2 · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mannycastaneda/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mannycastaneda">@mannycastaneda</a> · @Mason-Boom · @MetzgerHund · @mferber · @MHX792 · @michaeljauk · @miguel-del-Quebec · @moonwitch · @mrleblanc101 · @Mudflapper · @n0tishaan · @na-zar · @Nateay0 · @nebiros · @netheremp · @nickawilliams · @NickBenthem · @Nisgrak · @nk-tedo-001 · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nullsin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nullsin">@nullsin</a> · @okwme · @olivermrose · @padixa · @Pap1 · @Parakeet709 · @perlytiara · @pethersonlopes · @pikeas · @pro-sumer · @promarcel · @promonteiro89 · @psyrendust · @PurtucRobert · @rachelkd · @raymondtian30 · @redoadika · @RonenMars · @rsirota · @rtheodoro · @runar · @RyloRiz · @RyuSeongbin · @Sasquadatch · @schoesa · @scnario · @scsyc · @sdquinn · @SebastienBn · @shaneoreilly · @ShashankKarpal · @SkyTodInfi · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Snowman833/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Snowman833">@Snowman833</a> · @SpeedmaxX · @Star-Lord-PHB · @steermomo · @taciturnaxolotl · @TheBenMeadows · @TheDocHudson · @theherk · @thomast8 · @TianfeiXu · @tzm41 · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/vdpenaranda/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/vdpenaranda">@vdpenaranda</a> · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Vicjjh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Vicjjh">@Vicjjh</a> · @void-AGT · @volcbs · @walkintom · @wanfengtangyan · @wangzi0218 · @willingning-coder · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/woofingcough/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/woofingcough">@woofingcough</a> · @ylluminate · @zhang-stephen · @zinowiewfilip · <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Zorgatone/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Zorgatone">@Zorgatone</a> · @ztm-njau · @zubayrali</p>
+<p>and Andrew (andrwmai), crazyJosh, Danilo Carvalho, Etsef Zale, Fofer, HiroMike, influx, Jam, jak1mo, katla, Keylag, Kristian Kruse, krossen6, Let that sink in (neverthelessyo), lyly, Probert, Sal, siren, xX-Mordran-Xx, ꩜ツ iamnotacat ツ꩜ and everyone else on <a href="https://discord.gg/KDfWjWDnR4" rel="nofollow">Discord</a> who sent logs between releases, and the more than 80 people who ran the macOS 27 previews.</p>
+<p>Thaw 3 was translated on <a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a> by</p>
+<p>Alox (alox92) · baguettepowered · Cheng Chien (JamesQian1999) · Clazsci · David (lanssd) · DongHyeonDev · efehalilbeyoglu · Elton Volponi (EV5150) · Grzegorz Marciniak (UserGrzegorz) · Howard (howardhey) · J0KER2J0KER · James Lu (b159732000) · Jonatan Mark Bakucz (johnnybakucz) · Leonard Nürnberg (LennyN95) · Maciej Chojnacki (bytepl) · Roland Schütz (RobMcRob24) · shiQi (smile7pc) · Silvio Ferreira (SilvioFerreira) · Snowman833 · Takeshi Nishimura (takeshinishimura) · tom (tomqtom) · Tomás Pérez (tomy.perez) · Xihong Xie (Timmy140) · 杨成锴 (homeboyc) · 阿子 (zivalin)</p>
+<p>and everyone in <a href="https://github.com/thaw-app/Thaw/blob/development/CREDITS.md">Credits</a> whose Thaw 2 translations carry over.</p>
+<p>Thanks to our supporters:</p>
+<p><a href="https://vercel.com/open-source-program" rel="nofollow"><img src="https://camo.githubusercontent.com/1da7b932955df15c2d3b1e1245a7edfa5907fe26fb275b917749d2e9b1c5cb43/68747470733a2f2f76657263656c2e636f6d2f6f73732f70726f6772616d2d62616467652d323032362e737667" alt="Vercel OSS Program" data-canonical-src="https://vercel.com/oss/program-badge-2026.svg" style="max-width: 100%;"></a></p>
+<p>Thaw 3 was built with:</p>
+<ul>
+<li><a href="https://sonarcloud.io/project/overview?id=thaw-app_Thaw" rel="nofollow">SonarQube Cloud</a>: checks code quality and test coverage.</li>
+<li><a href="https://www.coderabbit.ai" rel="nofollow">CodeRabbit</a>: reviews pull requests.</li>
+<li><a href="https://www.strix.ai" rel="nofollow">Strix</a>: checks pull requests for security problems.</li>
+<li><a href="https://graphify.com" rel="nofollow">Graphify</a>: maps the code and checks what each pull request affects.</li>
+<li><a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a>: hosts the translations.</li>
+</ul>
+<p>Everything else is on <a href="https://www.getthaw.app/built-with" rel="nofollow">Built with</a>.</p>
+<p>Thank you. Thaw 3 wouldn't exist without you.</p>
+<h3>Support</h3>
+<p>If you find Thaw useful and want to support its development:</p>
+<ul>
+<li>GitHub Sponsors: <a href="https://github.com/sponsors/stonerl">https://github.com/sponsors/stonerl</a></li>
+<li>Ko-fi: <a href="https://ko-fi.com/stonerl" rel="nofollow">https://ko-fi.com/stonerl</a></li>
+<li>Patreon: <a href="https://www.patreon.com/c/stonerl" rel="nofollow">https://www.patreon.com/c/stonerl</a></li>
+<li>PayPal: <a href="https://www.paypal.me/tonifoerster" rel="nofollow">https://www.paypal.me/tonifoerster</a></li>
+</ul>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/thaw-app/Thaw/compare/3.0.0-alpha.1...3.0.0">thaw-app/Thaw@<tt>3.0.0-alpha.1...3.0.0</tt></a></p>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0/Thaw_3.0.0.zip" length="15274950" type="application/octet-stream" sparkle:edSignature="XY4SdKIZ0R8jz3BUd7gT2yLXkXVYZi93yPNpAWVcmB3j7Js2MGj+dy7LxdU9uh7eRXHqtY4Az3AM1fsjG53hCQ=="/>
+        </item>
+        <item>
             <title>3.0.0-rc.2</title>
             <pubDate>Sat, 05 Dec 2026 14:35:00 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-rc.2</link>
@@ -33,160 +238,6 @@
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.2/Thaw131-130.delta" sparkle:deltaFrom="130" length="1578602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aYKKlsFwhFof3I3+W6/0MzOHF/BkXMl/7cUAIjOsY86CQV+3hYzcRazVIHqBm/tDVRs0UKeE5/1N/6Sb1pJqDQ=="/>
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.2/Thaw131-126.delta" sparkle:deltaFrom="126" length="3121962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pG7fW5EncMta/uk24ZbUmaqpN3OGaytbImg8/R/IErXzTNjnXoopbcXZaOTDn+k27hrs3dCfKJMftbJ7eFxnBA=="/>
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.2/Thaw131-123.delta" sparkle:deltaFrom="123" length="5431098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T5q5pU5orF/x+6ebqqRWtz9A2mMYNR4AFeriCh6YKVEJ1HaXPm9iGJJelXgWpRRvQu5+NNOX+qWoueiIjrs3DA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>3.0.0-rc.1</title>
-            <pubDate>Fri, 04 Dec 2026 07:01:17 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-rc.1</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>130</sparkle:version>
-            <sparkle:shortVersionString>3.0.0-rc.1</sparkle:shortVersionString>
-            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>macOS 27 only · Build 130</strong></p>
-<p>This release candidate has everything from alpha.15, alpha.16 and alpha.17. Thaw uses less memory and power, and Wi-Fi, Bluetooth and Sound get Thaw's own items with panels like Control Center's. Moving a Control Center item no longer restarts Control Center, and Pop Out Editor is finished.</p>
-<div class="markdown-alert markdown-alert-note"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p>Making Thaw lighter meant changes across the app, so an issue fixed before might come back. If you see one, please <a href="https://github.com/thaw-app/Thaw/issues/new/choose">let us know</a>, so we can plan around it.</p>
-</div>
-<div class="markdown-alert markdown-alert-tip"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-light-bulb mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p><p>If you'd like to help, <a href="https://github.com/thaw-app/Thaw/issues/1529" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1529/hovercard">#1529</a> lists work that's ready to pick up. Some of it needs no Swift at all.</p>
-</div>
-<h3>New</h3>
-<ul>
-<li><strong>Replace Control Center items can replace Wi-Fi, Bluetooth and Sound</strong> with Thaw's own items.</li>
-<li><strong>The Sound replacement opens a panel like Apple's Sound module,</strong> with the volume slider, your outputs and Sound Settings. Hold Option when you click it to see inputs too.</li>
-<li><strong>When a monitor plays your sound over HDMI or DisplayPort, the Sound replacement's slider and mute set the monitor's own volume.</strong></li>
-<li><strong>The Wi-Fi and Bluetooth replacements open a panel like Sound's,</strong> with the on/off switch, your connection or devices, and their settings.</li>
-<li><strong>Pop Out Editor is no longer a work in progress.</strong></li>
-<li><strong>The Layout window shows the warnings Settings › Layout shows.</strong></li>
-<li><strong>The Layout window's item editor shows an item's position and width,</strong> and can move all of an app's items together.</li>
-<li><strong>The Layout window has a shortcut,</strong> "Show Layout in a window", and a link, <code class="notranslate">thaw://toggle-layout-window</code>.</li>
-<li><strong>Every item has its own "Show name and details on hover" switch</strong> in Layout. See <a href="https://github.com/thaw-app/Thaw/issues/1727" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1727/hovercard">#1727</a>.</li>
-<li><strong>One switch sets "Show when their icons change"</strong> for all the items selected in the Layout window.</li>
-<li><strong>With the Full hiding method, Layout warns when macOS leaves a Visible item off a menu bar that has room,</strong> and says what to do.</li>
-<li><strong>The Thaw Bar settings have Item spacing and Trim space around items.</strong></li>
-<li><strong><code class="notranslate">thaw://capture-hidden-items</code> takes the pictures of hidden items,</strong> as the Capture Hidden Items button in Layout does. It needs Settings URI on and an approved app.</li>
-<li><strong>Another app can show the Thaw Bar's items and open them,</strong> with <code class="notranslate">thaw://get-items</code>, <code class="notranslate">thaw://get-item-image</code> and <code class="notranslate">thaw://open-item</code>. It needs Settings URI on and an approved app.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li><strong>Thaw uses less memory and power.</strong></li>
-<li><strong>The welcome is shorter,</strong> and a first launch starts in Simple Mode.</li>
-<li><strong>The permissions window is smaller,</strong> with every permission in one list.</li>
-<li><strong>Simple Mode can take pictures of your hidden items.</strong> Capture Hidden Items shows under the sections preview while any of them has no picture.</li>
-<li><strong>Thaw takes pictures of hidden items only when you press Capture Hidden Items or an approved app sends <code class="notranslate">thaw://capture-hidden-items</code>,</strong> with either hiding method. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alexbuildsthings/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alexbuildsthings">@alexbuildsthings</a> in <a href="https://github.com/thaw-app/Thaw/issues/1534" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1534/hovercard">#1534</a>.</li>
-<li><strong>Setup and Troubleshooting no longer offer Reduced mode.</strong> A new app is coming to replace it.</li>
-<li><strong>The Standard hiding method is now called Full,</strong> and works as before.</li>
-<li><strong>An item that shows details on hover no longer shows its name as well,</strong> so the two don't overlap.</li>
-<li><strong>Modules shows a list like the other settings pages,</strong> or cards from the toolbar.</li>
-<li><strong>Settings says that Click, Hover and Scroll under "Show hidden items on" are optional.</strong></li>
-<li><strong>No setting carries an Alpha or Beta tag any more.</strong></li>
-<li><strong>"Panel instead of the status menu" is gone,</strong> so a right click on the Thaw icon always opens its menu.</li>
-<li><strong>The Thaw Bar's "Show clicked items in the menu bar" option is gone,</strong> since a clicked item is shown in the menu bar first either way.</li>
-<li><strong>Copy Version Information on the About page also copies how Thaw is set up,</strong> without naming any app or item.</li>
-<li><strong>Exported diagnostics no longer include saved item lists,</strong> and Thaw keeps only the newest five.</li>
-<li><strong>Known macOS 27 limitations says how to reach Wi-Fi, Bluetooth and Sound with Native hiding.</strong></li>
-<li><strong>The <code class="notranslate">enableControlItemPanel</code> and <code class="notranslate">openHiddenItemsInMenuBar</code> keys are gone from <code class="notranslate">thaw://</code>.</strong></li>
-<li><strong>A copy of Thaw you build yourself without a signing team checks that it only talks to its own menu bar capture helper,</strong> as release builds already do.</li>
-</ul>
-<h3>Fixed</h3>
-<h4>Control Center items</h4>
-<ul>
-<li><strong>Moving Wi-Fi, Bluetooth, Sound or another Control Center item into or out of Visible no longer empties the right side of the menu bar for a few seconds.</strong> Thaw used to restart Control Center for each change.</li>
-<li><strong>Starting or quitting Thaw no longer restarts Control Center,</strong> and Control Center items you hide stay hidden when Thaw quits.</li>
-<li><strong>Quitting Thaw brings back the Apple items its Control Center replacements stood in for.</strong></li>
-<li><strong>Turning off a Control Center replacement puts Apple's item back where the replacement was.</strong></li>
-<li><strong>A Control Center replacement that fails to start, or to restart after a spacing change, no longer leaves Apple's item hidden.</strong></li>
-<li><strong>With the arrangement set to Manual, Sound and Wi-Fi can be moved in the Layout bar again.</strong></li>
-<li><strong>The Input menu replacement shows your keyboard layout's short label,</strong> such as TR, as Apple's does, instead of a keyboard symbol.</li>
-<li><strong>After Control Center restarts, the menu bar puts your items back in order about three seconds sooner.</strong> Thaw was waiting for Live Activities and camera or microphone indicators that weren't showing.</li>
-</ul>
-<h4>Layout and items</h4>
-<ul>
-<li><strong>The menu bar no longer has an empty gap where Thaw's section dividers sit while their sections are closed.</strong> macOS gave each hidden divider the full spacing between items, so a gap could appear after a Space switch and stay until Thaw restarted. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/void-AGT/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/void-AGT">@void-AGT</a> in <a href="https://github.com/thaw-app/Thaw/issues/1596" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1596/hovercard">#1596</a>.</li>
-<li><strong>Revealing hidden items no longer leaves some of them on top of others,</strong> and any left that way are straightened out once the menu bar stops moving.</li>
-<li><strong>Menu bar apps that start or quit while Thaw runs are picked up right away,</strong> even those without a Dock icon.</li>
-<li><strong>Items that appear while the menu bar is being rearranged no longer go missing from Layout.</strong></li>
-<li><strong>Thaw no longer rearranges the menu bar while it is still settling</strong> after a launch or display change, and rebuilds it fewer times when it starts, especially with Native hiding.</li>
-<li><strong>With the arrangement set to Manual, items you put in Visible stay there when Thaw starts,</strong> as does an item you ⌘-drag to another section while Thaw is closed.</li>
-<li><strong>An app with several icons keeps their order when you move it into Hidden.</strong></li>
-<li><strong>An app that restarts while a profile applies keeps its place.</strong></li>
-<li><strong>An app without a bundle identifier keeps its place while other items are hidden,</strong> such as a command-line tool with a menu bar icon.</li>
-<li><strong>An app that keeps starting a second copy of itself no longer makes Thaw rescan and tidy the menu bar every few seconds.</strong></li>
-<li><strong>iStat Menus keeps its items' sections as their readings change.</strong> The Mac App Store version no longer fills Layout with a new item for every reading, the clock keeps its section when the weekday changes, and the battery item keeps its section when its charging state changes.</li>
-<li><strong>Thaw no longer mistakes an item with a changing title for a new one</strong> on a display to the left of your main display.</li>
-<li><strong>Stats' icons can be moved</strong> and no longer snap back or split around Thaw's icon.</li>
-<li><strong>Synology Drive's icon can be moved.</strong></li>
-<li><strong>A reorder in Layout keeps applying until the menu bar shows it.</strong></li>
-<li><strong>Thaw saves menu bar changes and moves items that don't fit,</strong> even when it missed some apps while looking.</li>
-<li><strong>An app's icons no longer show in a folder and in the menu bar at once.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/AuthorProxy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/AuthorProxy">@AuthorProxy</a> in <a href="https://github.com/thaw-app/Thaw/issues/1617" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1617/hovercard">#1617</a>.</li>
-<li><strong>Layout offers Thaw's own Focus item</strong> even if you never changed how Focus shows in the menu bar.</li>
-<li><strong>Visible items no longer show another app's icon in Layout</strong> when macOS draws them away from where their app says they are.</li>
-<li><strong>Narrow menu bar icons, such as Stats' bar charts, show their own picture in Layout</strong> and no longer the app's icon.</li>
-<li><strong>Resetting the layout shows item pictures in the Layout bar right away.</strong></li>
-<li><strong>The Layout window's filter and section strip fit a narrow list</strong> and are no longer cut off at both ends.</li>
-<li><strong>⌘Z while you type a group name on the Layout settings page undoes the typing first,</strong> instead of undoing your last layout change.</li>
-<li><strong>Two layout backups made in the same second no longer overwrite each other.</strong></li>
-<li><strong>Layout, Search and menu bar scans are faster with many items.</strong></li>
-<li><strong>App menus Thaw hid always come back when hidden items close,</strong> also in full screen or with Settings open.</li>
-<li><strong>A click on another app's overlay over the menu bar no longer shows or hides the Hidden section as well,</strong> such as an island drawn at the top of the screen.</li>
-<li><strong>With a slow double-click speed in macOS, two separate clicks on empty menu bar space no longer open Always Hidden.</strong></li>
-</ul>
-<h4>Thaw Bar and item pictures</h4>
-<ul>
-<li><strong>Thaw Bar pictures of hidden items wait until the item has finished sliding in,</strong> and a picture taken too early is retaken, so fewer come out cut in half.</li>
-<li><strong>The Thaw Bar spaces items as the menu bar does,</strong> also with reduced menu bar spacing, trims transparent side margins from captured icons and keeps a minimum gap between them.</li>
-<li><strong>A hidden item comes back to the Thaw Bar within seconds of its app restarting.</strong></li>
-<li><strong>The Thaw Bar no longer stays at the right edge</strong> when it opens before the Thaw icon reports where it is.</li>
-<li><strong>A hidden item you open from the Thaw Bar gets a new picture once its menu closes.</strong></li>
-<li><strong>A hidden item opened from the Thaw Bar on another display opens its menu there.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/RyuSeongbin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/RyuSeongbin">@RyuSeongbin</a> in <a href="https://github.com/thaw-app/Thaw/issues/1356" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1356/hovercard">#1356</a>.</li>
-<li><strong>Revealed items hide again when the pointer rests where the Thaw Bar was.</strong></li>
-<li><strong>Thaw updates a hidden item's picture when its icon gets shorter,</strong> such as Docker Desktop's new whale.</li>
-<li><strong>A new picture no longer shows the item highlighted</strong> when its menu was open at the time.</li>
-<li><strong>Item pictures saved by earlier builds are taken again,</strong> so a cut-off or wrong picture no longer survives relaunches.</li>
-</ul>
-<h4>Settings</h4>
-<ul>
-<li><strong>About 600 texts added since late October can now be translated,</strong> such as the Layout page's tabs, tips and hiding options. They had not reached the string catalog, so they stayed in English in every language.</li>
-<li><strong>The description under the captured menu bar image can now use your app language.</strong></li>
-<li><strong>Thaw keeps a setting you change right before closing Settings.</strong></li>
-<li><strong>Closing Settings no longer sends What's New or Credits behind other apps.</strong></li>
-<li><strong>Grant Access for Notifications in Settings › Privacy asks macOS,</strong> and Thaw learns of a permission granted there when Settings closes.</li>
-</ul>
-<h4>Other</h4>
-<ul>
-<li><strong>Pressing Return right after typing in menu bar search opens a result for the current search text.</strong></li>
-<li><strong>Clicking the clock in a full-screen app on a MacBook with a notch opens Notification Center again.</strong></li>
-<li><strong>Quit in the Reduced mode menu no longer leaves Thaw running.</strong></li>
-<li><strong>A copy of Thaw you build yourself without a signing team no longer quits about a minute after you log in.</strong></li>
-<li><strong>Switching away from Thaw no longer logs an NSMenu assertion failure.</strong></li>
-<li><strong>The log no longer fills with failed lookups from Thaw.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wangzi0218/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wangzi0218">@wangzi0218</a> in <a href="https://github.com/thaw-app/Thaw/issues/1662" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1662/hovercard">#1662</a>.</li>
-<li><strong>The widget icon lights another dot as soon as a reading crosses it.</strong></li>
-<li><strong><code class="notranslate">thawctl --help</code> and <code class="notranslate">thawctl -h</code> exit successfully</strong> and print to standard output.</li>
-<li><strong><code class="notranslate">thawctl reveal-item</code> needs exactly one of <code class="notranslate">--bundle</code> or <code class="notranslate">--item-id</code>.</strong></li>
-<li><strong><code class="notranslate">thawctl set</code> turns down a setting with no name.</strong></li>
-</ul>
-<h3>Thanks</h3>
-<ul>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> gave hidden items a new picture once their menu closes (<a href="https://github.com/thaw-app/Thaw/pull/1620" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1620/hovercard">#1620</a>), updated a picture when an icon gets shorter (<a href="https://github.com/thaw-app/Thaw/pull/1666" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1666/hovercard">#1666</a>), kept hidden items in the Thaw Bar when their app restarts (<a href="https://github.com/thaw-app/Thaw/pull/1713" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1713/hovercard">#1713</a>), spaced Thaw Bar items as the menu bar does (<a href="https://github.com/thaw-app/Thaw/pull/1737" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1737/hovercard">#1737</a>) and kept a locally built Thaw running after its Focus filter runs (<a href="https://github.com/thaw-app/Thaw/pull/1484" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1484/hovercard">#1484</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/elior-esh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/elior-esh">@elior-esh</a> added isolated previews for the Tools pages (<a href="https://github.com/thaw-app/Thaw/pull/1603" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1603/hovercard">#1603</a>), moved the move refusal, group interleaving, reveal repair and section order checks out of <code class="notranslate">MenuBarItemManager+Moving</code> (<a href="https://github.com/thaw-app/Thaw/pull/1654" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1654/hovercard">#1654</a>, <a href="https://github.com/thaw-app/Thaw/pull/1683" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1683/hovercard">#1683</a>, <a href="https://github.com/thaw-app/Thaw/pull/1688" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1688/hovercard">#1688</a>), steadied three tests (<a href="https://github.com/thaw-app/Thaw/pull/1694" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1694/hovercard">#1694</a>, <a href="https://github.com/thaw-app/Thaw/pull/1696" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1696/hovercard">#1696</a>, <a href="https://github.com/thaw-app/Thaw/pull/1732" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1732/hovercard">#1732</a>) and, in ThawUI, added Xcode previews for the shared controls, the onboarding and settings pieces, pickers, sections, forms, sliders and the sidebar (<a href="https://github.com/thaw-app/ThawUI/pull/11" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/11/hovercard">ThawUI#11</a>, <a href="https://github.com/thaw-app/ThawUI/pull/12" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/12/hovercard">ThawUI#12</a>, <a href="https://github.com/thaw-app/ThawUI/pull/13" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/13/hovercard">ThawUI#13</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> made <code class="notranslate">thawctl --help</code> succeed (<a href="https://github.com/thaw-app/Thaw/pull/1634" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1634/hovercard">#1634</a>) and <code class="notranslate">thawctl set</code> turn down a setting with no name (<a href="https://github.com/thaw-app/Thaw/pull/1656" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1656/hovercard">#1656</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/dmisgano99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dmisgano99">@dmisgano99</a> made the clock open Notification Center again in full screen on a MacBook with a notch (<a href="https://github.com/thaw-app/Thaw/pull/1673" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1673/hovercard">#1673</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alox92/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alox92">@alox92</a> spaced Thaw Bar icons by their visible bounds (<a href="https://github.com/thaw-app/Thaw/pull/1693" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1693/hovercard">#1693</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nahuelcamillo/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nahuelcamillo">@nahuelcamillo</a> matched the Mac App Store iStat Menus helper (<a href="https://github.com/thaw-app/Thaw/pull/1697" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1697/hovercard">#1697</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/chai-in/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/chai-in">@chai-in</a> kept the iStat Menus clock in its saved section (<a href="https://github.com/thaw-app/Thaw/pull/1709" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1709/hovercard">#1709</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pengusto/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pengusto">@pengusto</a> made the description under the captured menu bar image translatable (<a href="https://github.com/thaw-app/Thaw/pull/1742" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1742/hovercard">#1742</a>) and made ⌘Z undo a group name's typing first (<a href="https://github.com/thaw-app/Thaw/pull/1749" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1749/hovercard">#1749</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/EvanProgramming/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/EvanProgramming">@EvanProgramming</a> made Thaw and its capture helper check each other in builds without a signing team (<a href="https://github.com/thaw-app/Thaw/pull/1757" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1757/hovercard">#1757</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/WGlegola/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/WGlegola">@WGlegola</a> added previews for the Displays pages (<a href="https://github.com/thaw-app/Thaw/pull/1695" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1695/hovercard">#1695</a>) and moved the unpark decisions out of <code class="notranslate">MenuBarItemManager+RestrictionRepair</code> (<a href="https://github.com/thaw-app/Thaw/pull/1703" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1703/hovercard">#1703</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/mithulpranav24012008/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/mithulpranav24012008">@mithulpranav24012008</a> added previews for the General settings rows (<a href="https://github.com/thaw-app/Thaw/pull/1723" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1723/hovercard">#1723</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/amanthanvi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/amanthanvi">@amanthanvi</a> stopped the HUD capsule from resizing its own panel (<a href="https://github.com/thaw-app/ThawUI/pull/14" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/14/hovercard">ThawUI#14</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/hvbris/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/hvbris">@hvbris</a> asked for the hover switch, and <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/PurtucRobert/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/PurtucRobert">@PurtucRobert</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/macdaddy1944/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/macdaddy1944">@macdaddy1944</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/zinowiewfilip/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/zinowiewfilip">@zinowiewfilip</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Macador/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Macador">@Macador</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/okwme/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/okwme">@okwme</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/felixkaiser/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/felixkaiser">@felixkaiser</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/flwrenn/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/flwrenn">@flwrenn</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ldjessee-code/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ldjessee-code">@ldjessee-code</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/ksinan647/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/ksinan647">@ksinan647</a> and <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/scnario/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/scnario">@scnario</a> reported the bugs this release fixes.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.1/Thaw_3.0.0-rc.1.zip" length="15731982" type="application/octet-stream" sparkle:edSignature="CXiDgbTtdpe+4ZlPlDh1NAW3h4WkD/35rCNtnE0qrCr56Im4dQPkftwx6MRIozkUUy9IGxYaT64OnTvn62EmCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.1/Thaw130-126.delta" sparkle:deltaFrom="126" length="2811246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jfatGRD6WYYOlIRdwMVyRJHywqHBc6pUV4i4AsYvtu1VglVuzpfpjj9PxPCDhelNZKKRR7pNex9OjF/4J8jmDg=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.1/Thaw130-123.delta" sparkle:deltaFrom="123" length="5225326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lSSwZgnjr4RTcMdBtPIz81Ne6XpqKPXGxMPke4/+1sgAmUyGu80oKAUx71PhXPBJ7yZcI5YGGd0q4+XhX55uAw=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-rc.1/Thaw130-122.delta" sparkle:deltaFrom="122" length="5245246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+dqvQasSYz+TU9HSpabRxIgF0eQNMlIx9yHMdul8jA8ZNcvdr+P9/RUVLAiI6hy6kxKZC6Q/c65p09lY930qBg=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -262,385 +313,6 @@
             </sparkle:deltas>
         </item>
         <item>
-            <title>3.0.0-alpha.16</title>
-            <pubDate>Sat, 28 Nov 2026 13:16:47 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.16</link>
-            <sparkle:channel>alpha</sparkle:channel>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>3.0.0-alpha.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>macOS 27 only · Build 128</strong></p>
-<div class="markdown-alert markdown-alert-note"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p>Making Thaw lighter meant changes across the app, so an issue fixed before might come back. If you see one, please <a href="https://github.com/thaw-app/Thaw/issues/new/choose">let us know</a>, so we can plan around it.</p>
-</div>
-<h3>New</h3>
-<ul>
-<li>Replace Control Center items can now replace Wi-Fi, Bluetooth and Sound with Thaw's own items.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li>Modules shows a list like the other settings pages, or cards from the toolbar.</li>
-<li>Settings now says that Click, Hover and Scroll under "Show hidden items on" are optional.</li>
-<li>Exported diagnostics no longer include saved item lists, and Thaw keeps only the newest five.</li>
-<li>Known macOS 27 limitations now says how to reach Wi-Fi, Bluetooth and Sound with Native hiding.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>Switching away from Thaw no longer logs an NSMenu assertion failure.</li>
-<li>Thaw Bar pictures of hidden items are taken once the item has finished sliding in, so fewer come out cut in half.</li>
-<li>Menu bar apps that start or quit while Thaw runs are picked up right away, even those without a Dock icon.</li>
-<li>With the arrangement set to Manual, items you put in Visible stay there when Thaw starts.</li>
-<li>With the arrangement set to Manual, an item you ⌘-drag to another section while Thaw is closed stays there when Thaw starts.</li>
-<li>Revealing hidden items no longer leaves some of them on top of others in the menu bar.</li>
-<li>The Thaw Bar trims transparent side margins from captured icons and keeps a minimum gap between items.</li>
-<li>iStat Menus from the Mac App Store no longer fills Layout with a new item for every reading.</li>
-<li>The iStat Menus clock keeps its saved section when the weekday changes, also with seconds or without a comma.</li>
-<li>The iStat Menus battery item keeps its saved section when its charging state changes.</li>
-<li>Resetting the layout shows item pictures in the Layout bar right away.</li>
-<li>Closing Settings no longer sends What's New or Credits behind other apps.</li>
-<li>With the arrangement set to Manual, Sound and Wi-Fi can be moved in the Layout bar again.</li>
-<li>Item pictures saved by earlier builds are taken again, so a cut-off or wrong picture no longer survives relaunches.</li>
-<li>Visible items no longer show another app's icon in Layout when macOS draws them away from where their app says they are.</li>
-<li>A Control Center replacement that fails to start, or to restart after a spacing change, no longer leaves Apple's item hidden.</li>
-<li>Turning off a Control Center replacement puts Apple's item back where the replacement was.</li>
-<li>Stats' icons can be moved and no longer snap back or split around Thaw's icon.</li>
-<li>Thaw rebuilds the menu bar fewer times when it starts, especially with Native hiding.</li>
-<li>Control Center items you hide stay hidden when Thaw quits, so starting Thaw no longer restarts Control Center.</li>
-<li>Quitting Thaw brings back the Apple items its Control Center replacements stood in for.</li>
-<li>An app with several icons keeps their order when you move it into Hidden.</li>
-<li>Two layout backups made in the same second no longer overwrite each other.</li>
-<li>An app that keeps starting a second copy of itself no longer makes Thaw rescan and tidy the menu bar every few seconds.</li>
-<li>Layout, Search and menu bar scans are faster with many items.</li>
-<li>With a slow double-click speed in macOS, two separate clicks on empty menu bar space no longer open Always Hidden.</li>
-<li>Layout offers Thaw's own Focus item even if you never changed how Focus shows in the menu bar.</li>
-<li>App menus Thaw hid always come back when hidden items close, also in full screen or with Settings open.</li>
-<li>Items that appear while the menu bar is being rearranged no longer go missing from Layout.</li>
-<li>Quit in the Reduced mode menu no longer leaves Thaw running.</li>
-<li>Thaw no longer rearranges the menu bar while it is still settling after a launch or display change.</li>
-<li>Thaw Bar pictures taken while an item is still sliding in are retaken instead of kept cut off.</li>
-<li>Items left on top of each other by a reveal are straightened out once the menu bar stops moving.</li>
-<li>The Thaw Bar no longer stays at the right edge when it opens before the Thaw icon reports where it is.</li>
-<li>A hidden item comes back to the Thaw Bar within seconds of its app restarting.</li>
-</ul>
-<h3>Thanks</h3>
-<ul>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/elior-esh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/elior-esh">@elior-esh</a> moved the group interleaving, reveal repair and section order checks out of <code class="notranslate">MenuBarItemManager+Moving</code> (<a href="https://github.com/thaw-app/Thaw/pull/1683" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1683/hovercard">#1683</a>, <a href="https://github.com/thaw-app/Thaw/pull/1688" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1688/hovercard">#1688</a>) and steadied two tests (<a href="https://github.com/thaw-app/Thaw/pull/1694" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1694/hovercard">#1694</a>, <a href="https://github.com/thaw-app/Thaw/pull/1696" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1696/hovercard">#1696</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alox92/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alox92">@alox92</a> spaced Thaw Bar icons by their visible bounds (<a href="https://github.com/thaw-app/Thaw/pull/1693" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1693/hovercard">#1693</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/WGlegola/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/WGlegola">@WGlegola</a> added previews for the Displays pages (<a href="https://github.com/thaw-app/Thaw/pull/1695" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1695/hovercard">#1695</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/nahuelcamillo/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/nahuelcamillo">@nahuelcamillo</a> matched the Mac App Store iStat Menus helper (<a href="https://github.com/thaw-app/Thaw/pull/1697" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1697/hovercard">#1697</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/chai-in/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/chai-in">@chai-in</a> kept the iStat Menus clock in its saved section (<a href="https://github.com/thaw-app/Thaw/pull/1709" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1709/hovercard">#1709</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/amanthanvi/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/amanthanvi">@amanthanvi</a> stopped the HUD capsule from resizing its own panel (<a href="https://github.com/thaw-app/ThawUI/pull/14" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/14/hovercard">ThawUI#14</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> kept hidden items in the Thaw Bar when their app restarts (<a href="https://github.com/thaw-app/Thaw/pull/1713" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1713/hovercard">#1713</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/PurtucRobert/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/PurtucRobert">@PurtucRobert</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/dmisgano99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dmisgano99">@dmisgano99</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/macdaddy1944/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/macdaddy1944">@macdaddy1944</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/zinowiewfilip/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/zinowiewfilip">@zinowiewfilip</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Macador/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Macador">@Macador</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wangzi0218/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wangzi0218">@wangzi0218</a>, <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/okwme/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/okwme">@okwme</a> and <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/felixkaiser/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/felixkaiser">@felixkaiser</a> reported the bugs this release fixes.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.16/Thaw_3.0.0-alpha.16.zip" length="14444509" type="application/octet-stream" sparkle:edSignature="YaGT91lcrVBkeNXP5msW+7hgUfKtvYGum0ClNw6xCn5WxIv052bdFbRBb/mTW0K+HMM+Fez3y9hU+lvIAgyrCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.16/Thaw128-127.delta" sparkle:deltaFrom="127" length="1766354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZveRA0pd/H8/c7fN82kADPDgLhaG/HbB8+08cQ1NNB16r2+o3NlnDquC46fP2YfiNpg7H9oWbHjOBpz8Wl6rBA=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.16/Thaw128-125.delta" sparkle:deltaFrom="125" length="2576886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BoZyzPPkleqx0VF18WV1/HBX7MWkwyJvmkpr/PYZUfytOf+UFuNzXfxYyEOs3vLAXillTu2mZLoElhMiYa/NDg=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.16/Thaw128-124.delta" sparkle:deltaFrom="124" length="3869238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LgRiYwkYxCZyb1bJxH2Urp9iEZ16Elz0vzVf7FjzckUlRxNlzRFW7KEa8slX5RDoyv07KMIWXdJiI4cKFGO6Aw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>3.0.0-alpha.15</title>
-            <pubDate>Mon, 23 Nov 2026 01:19:09 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-alpha.15</link>
-            <sparkle:channel>alpha</sparkle:channel>
-            <sparkle:version>127</sparkle:version>
-            <sparkle:shortVersionString>3.0.0-alpha.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>macOS 27 only · Build 127</strong></p>
-<p>Greetings from Vice City! This alpha rolls up every fix since beta 7, plus the first round of making Thaw lighter. Thaw 3 is feature frozen now, so it's fixes from here on. Small ones land in the alphas first, and anything that gets in your way heads to the next beta too.</p>
-<div class="markdown-alert markdown-alert-note"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-info mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg>Note</p><p>Making Thaw lighter meant changes across the app, so an issue fixed before might come back. If you see one, please <a href="https://github.com/thaw-app/Thaw/issues/new/choose">let us know</a>, so we can plan around it.</p>
-</div>
-<div class="markdown-alert markdown-alert-tip"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-light-bulb mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p><p>If you'd like to help, <a href="https://github.com/thaw-app/Thaw/issues/1529" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1529/hovercard">#1529</a> lists work that's ready to pick up. Some of it needs no Swift at all.</p>
-</div>
-<h3>Changed</h3>
-<ul>
-<li><strong>Thaw uses less memory and power.</strong></li>
-<li><strong>The welcome is shorter,</strong> and a first launch starts in Simple Mode.</li>
-<li><strong>The permissions window is smaller,</strong> with every permission in one list.</li>
-<li><strong>Simple Mode can take pictures of your hidden items.</strong> Capture Hidden Items shows under the sections preview while any of them has no picture.</li>
-<li><strong>Setup and Troubleshooting no longer offer Reduced mode.</strong> If you're using it, it keeps working.</li>
-<li><strong>Thaw takes pictures of hidden items only when you press Capture Hidden Items,</strong> with either hiding method. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/alexbuildsthings/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/alexbuildsthings">@alexbuildsthings</a> in <a href="https://github.com/thaw-app/Thaw/issues/1534" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1534/hovercard">#1534</a>.</li>
-</ul>
-<h3>Fixed</h3>
-<h4>Layout and items</h4>
-<ul>
-<li><strong>The menu bar no longer has an empty gap where Thaw's section dividers sit while their sections are closed.</strong> macOS gave each hidden divider the full spacing between items, so a gap could appear after a Space switch and stay until Thaw restarted. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/void-AGT/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/void-AGT">@void-AGT</a> in <a href="https://github.com/thaw-app/Thaw/issues/1596" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1596/hovercard">#1596</a>.</li>
-<li><strong>An app that restarts while a profile applies keeps its place.</strong></li>
-<li><strong>Thaw no longer mistakes an item with a changing title for a new one</strong> on a display to the left of your main display.</li>
-<li><strong>A reorder in Layout keeps applying until the menu bar shows it.</strong></li>
-<li><strong>Thaw saves menu bar changes and moves items that don't fit,</strong> even when it missed some apps while looking.</li>
-<li><strong>An app's icons no longer show in a folder and in the menu bar at once.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/AuthorProxy/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/AuthorProxy">@AuthorProxy</a> in <a href="https://github.com/thaw-app/Thaw/issues/1617" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1617/hovercard">#1617</a>.</li>
-<li><strong>The log no longer fills with failed lookups from Thaw.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/wangzi0218/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/wangzi0218">@wangzi0218</a> in <a href="https://github.com/thaw-app/Thaw/issues/1662" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1662/hovercard">#1662</a>.</li>
-</ul>
-<h4>Thaw Bar and item pictures</h4>
-<ul>
-<li><strong>A hidden item you open from the Thaw Bar gets a new picture once its menu closes.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1620" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1620/hovercard">#1620</a>.</li>
-<li><strong>Thaw updates a hidden item's picture when its icon gets shorter,</strong> such as Docker Desktop's new whale. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1666" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1666/hovercard">#1666</a>.</li>
-<li><strong>A new picture no longer shows the item highlighted</strong> when its menu was open at the time.</li>
-<li><strong>Revealed items hide again when the pointer rests where the Thaw Bar was.</strong></li>
-<li><strong>A hidden item opened from the Thaw Bar on another display opens its menu there.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/RyuSeongbin/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/RyuSeongbin">@RyuSeongbin</a> in <a href="https://github.com/thaw-app/Thaw/issues/1356" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1356/hovercard">#1356</a>.</li>
-</ul>
-<h4>Other</h4>
-<ul>
-<li><strong>Clicking the clock in a full-screen app on a MacBook with a notch opens Notification Center again.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/dmisgano99/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/dmisgano99">@dmisgano99</a> in <a href="https://github.com/thaw-app/Thaw/pull/1673" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1673/hovercard">#1673</a>.</li>
-<li><strong><code class="notranslate">thawctl --help</code> and <code class="notranslate">thawctl -h</code> exit successfully</strong> and print to standard output. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1634" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1634/hovercard">#1634</a>.</li>
-<li><strong><code class="notranslate">thawctl reveal-item</code> needs exactly one of <code class="notranslate">--bundle</code> or <code class="notranslate">--item-id</code>.</strong></li>
-<li><strong><code class="notranslate">thawctl set</code> turns down a setting with no name.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1656" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1656/hovercard">#1656</a>.</li>
-<li><strong>Thaw keeps a setting you change right before closing Settings.</strong></li>
-<li><strong>The widget icon lights another dot as soon as a reading crosses it.</strong></li>
-</ul>
-<h3>Thanks</h3>
-<ul>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/elior-esh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/elior-esh">@elior-esh</a> added isolated previews for the Tools pages (<a href="https://github.com/thaw-app/Thaw/pull/1603" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1603/hovercard">#1603</a>) and moved the move refusal checks out of <code class="notranslate">MenuBarItemManager+Moving</code> (<a href="https://github.com/thaw-app/Thaw/pull/1654" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1654/hovercard">#1654</a>). In ThawUI they added Xcode previews for the shared controls, the onboarding and settings pieces, pickers, sections, forms, sliders and the sidebar (<a href="https://github.com/thaw-app/ThawUI/pull/11" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/11/hovercard">ThawUI#11</a>, <a href="https://github.com/thaw-app/ThawUI/pull/12" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/12/hovercard">ThawUI#12</a>, <a href="https://github.com/thaw-app/ThawUI/pull/13" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/ThawUI/pull/13/hovercard">ThawUI#13</a>).</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.15/Thaw_3.0.0-alpha.15.zip" length="13460325" type="application/octet-stream" sparkle:edSignature="CqPaS3VgZ/XcTb9WRhsOcnnOMYFkab3b+qPhXqdy9QUZ2zQoaeB0ZWwKUp9lOAt+/0HgJo+V4sgHsa8uRttHCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.15/Thaw127-125.delta" sparkle:deltaFrom="125" length="2047050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ML0+GJzxuCKTLbCxKlDe8ePYn2iySA3WJjF4OmDtRU26OabDm6TA+FR7VlzgyM6Pljo5l+FhtV2QUPzcW5S1CA=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.15/Thaw127-124.delta" sparkle:deltaFrom="124" length="3605914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CY95tLZAf0fYbrvRnqP9F1FWrPCW7vxEMFOLeN1B8IAxZuKwjFt6y4ecTOXC8z1F680Yd7/dcANIu+cUnemNDg=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-alpha.15/Thaw127-120.delta" sparkle:deltaFrom="120" length="4872134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qawK2xxtCTVDVA5mmS7j2EBL/gAWagI24MIEXa6QT/OLidBO6rPic5TcD6IXv7PLtrqlshiMepwPQWc1CFEcBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>3.0.0-beta.7</title>
-            <pubDate>Wed, 18 Nov 2026 02:28:39 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.7</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>126</sparkle:version>
-            <sparkle:shortVersionString>3.0.0-beta.7</sparkle:shortVersionString>
-            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><strong>macOS 27 only · Build 126</strong></p>
-<p>This beta has everything from alpha.13 and alpha.14, and the fixes made since. Scripts, Triggers and Widgets become modules you can switch on and off, Settings is rebuilt on <a href="https://github.com/thaw-app/ThawUI">ThawUI</a>, Layout gets a pop-out window and undo for every edit, and search becomes Floe's launcher. Your settings, triggers, scripts and widget design carry over.</p>
-<p>Thaw 3 is now feature frozen: no new features before 3.0, only finishing the ones already here, like Pop Out Editor. From here on, betas only get fixes for bugs that get in your way, and smaller fixes ship in the alphas. See you in Vice City.</p>
-<div class="markdown-alert markdown-alert-tip"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-light-bulb mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg>Tip</p><p>If you'd like to help, <a href="https://github.com/thaw-app/Thaw/issues/1529" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1529/hovercard">#1529</a> lists work that's ready to pick up. Some of it needs no Swift at all.</p>
-</div>
-<h3>New</h3>
-<ul>
-<li><strong>Pop Out Editor (work in progress).</strong> Opens Layout in a window with every item in a list, a filter, an editor for the selected item and full keyboard control.</li>
-<li><strong>Every Layout edit can be undone</strong> with ⌘Z, including moving a group, Move to and Move All.</li>
-<li><strong>Drag down the Layout window's checkboxes</strong> to show or hide several items at once.</li>
-<li><strong>Trackpad taps for Layout and sliders,</strong> when a drag crosses a section or lands and when a slider reaches its default.</li>
-<li><strong>The current Space in the menu bar,</strong> in Displays › Spaces.</li>
-<li><strong>Layout warns when items don't fit or macOS hides Focus,</strong> with a one-click fix for each. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/JosefGvirt/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/JosefGvirt">@JosefGvirt</a> in <a href="https://github.com/thaw-app/Thaw/issues/1477" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1477/hovercard">#1477</a>.</li>
-<li><strong>The widget icon shows real readings</strong> and Bluetooth audio, in a larger size. Suggested by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/joaofrgomes/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/joaofrgomes">@joaofrgomes</a> in <a href="https://github.com/thaw-app/Thaw/issues/1378" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1378/hovercard">#1378</a>.</li>
-<li><strong>Thaw 2 settings are back:</strong> Always Hidden only, inline notch overflow, Settings without a Dock icon, and log size and retention.</li>
-<li><strong>Settings that only worked through links have rows</strong> in Visibility and Layout.</li>
-<li><strong>Export Logs</strong> zips logs and capture samples for a bug report, in Troubleshooting.</li>
-<li><strong>Privacy shows the Notifications permission.</strong></li>
-<li><strong>Displays lists displays that aren't connected,</strong> and can forget them.</li>
-<li><strong>Hold Option on Capture Hidden Items to retake every picture.</strong></li>
-<li><strong>Release notes can stay closed after an update,</strong> in Privacy.</li>
-<li><strong>Modules.</strong> Settings › Modules switches Scripts, Triggers and Widgets on and off, and a module that's off doesn't run.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li><strong>Search is rebuilt as Floe's launcher,</strong> grouped by section in an Extended or Compact layout, and it takes its look from your menu bar.</li>
-<li><strong>Settings search goes to the row</strong> and finds each module's switch.</li>
-<li><strong>Segmented choices and the tabs in Settings are the system's own control.</strong> The selection is a glass lens you can press and drag across the choices.</li>
-<li><strong>The Thaw Bar has its own switch again,</strong> and so does double-clicking Thaw's icon for Always Hidden. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/malash/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/malash">@malash</a> in <a href="https://github.com/thaw-app/Thaw/pull/1339" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1339/hovercard">#1339</a>.</li>
-<li><strong>Apply to All Displays asks first.</strong></li>
-<li><strong>Reset Thaw clears everything but your layout and profiles,</strong> and Reset permissions forgets the files you picked.</li>
-<li><strong>Thaw reads a busy menu bar faster,</strong> and profiles and looks follow a Space switch sooner.</li>
-<li><strong>The Thaw Bar drops in from the menu bar.</strong></li>
-<li><strong>Switch to Reduced mode from Troubleshooting,</strong> where Thaw runs as one icon that hides whole apps.</li>
-<li><strong>What's New shows its Stable, Beta and Alpha tabs beside the title.</strong></li>
-<li><strong>Thaw does less work while the menu bar sits idle.</strong> It no longer redraws the bar's look on every click or asks about every running app every three seconds.</li>
-<li><strong>The item list in Troubleshooting also records where macOS draws each item.</strong></li>
-<li><strong>Capture samples also include the picture Thaw kept for each hidden item.</strong></li>
-</ul>
-<h4>Modules</h4>
-<ul>
-<li><strong>Triggers, Scripts and Widgets run as small apps next to Thaw.</strong> Open each from its page in Settings. The widget icon moved there from Experiments.</li>
-<li><strong>Profile switches don't wait for a "before switching" script,</strong> and scripts go with a profile you export or copy.</li>
-</ul>
-<h4>Thaw's icon</h4>
-<ul>
-<li><strong>The cube in Thaw's icon is even.</strong> Its top face no longer looks paler than its sides, and the shapes inside it share one flat cream.</li>
-</ul>
-<h4>Settings</h4>
-<ul>
-<li><strong>A new sidebar,</strong> with everyday pages first, then your modules, then Modules, Privacy and Tools, and About last.</li>
-<li><strong>Modules is a grid of cards,</strong> each with the part's icon, what it does and its switch. Profiles can be turned off there too, and your saved profiles are kept.</li>
-<li><strong>Some pages moved:</strong> Displays &amp; Spaces is now Displays, Automation became Triggers and Scripts, and Experiments' features sit on the pages they belong to.</li>
-<li><strong>Theme: System, Light, Dark or Black,</strong> in General › Language and theme, replacing "Black background in dark mode".</li>
-<li><strong>Fewer glass finishes:</strong> Glass with a Tint switch, and Liquid Glass with Edge, Sheer, Dim, Invert and Dynamic Glass.</li>
-<li><strong>The Thaw Bar's own look has a Corners slider,</strong> from square to round, and Corners sliders show their value.</li>
-<li><strong>Hide items again is one menu</strong> in Simple Mode and Visibility: Never, When I click elsewhere, When I switch apps or a delay.</li>
-<li><strong>One name for each thing</strong> across Settings and menus, with the sections called Visible, Hidden and Always Hidden and a badge on Alpha and Beta features.</li>
-<li><strong>The Thaw Bar's Location choices say where it opens,</strong> and shortcuts have their own choice, When opened by a shortcut.</li>
-<li><strong>Displays has a Template tab</strong> with the Thaw Bar and spacing settings for new displays.</li>
-<li><strong>Spacing has one warning at the top,</strong> and Layout explains Apple's items in Known macOS 27 limitations.</li>
-<li><strong>The arrow keys step through What's New and Acknowledgements,</strong> and permission icons line up.</li>
-</ul>
-<h3>Fixed</h3>
-<h4>Layout and items</h4>
-<ul>
-<li><strong>An item that shows live text is recognized as one item within about two minutes,</strong> such as a clock or a song title.</li>
-<li><strong>The Layout window's green button zooms it instead of going full screen,</strong> where only quitting Thaw got you out.</li>
-<li><strong>The widget icon hides again with the Native hiding method.</strong> It stayed on the menu bar in Hidden and Always Hidden.</li>
-<li><strong>Native hiding starts again when a hidden app has no entry in System Settings › Menu Bar,</strong> such as one you removed. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/SebastienBn/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/SebastienBn">@SebastienBn</a> in <a href="https://github.com/thaw-app/Thaw/issues/1513" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1513/hovercard">#1513</a>.</li>
-<li><strong>Native hiding hides your apps again when macOS puts its list back right after Thaw changed it.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/macdaddy1944/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/macdaddy1944">@macdaddy1944</a> in <a href="https://github.com/thaw-app/Thaw/issues/1501" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1501/hovercard">#1501</a>.</li>
-<li><strong>An app you switched back on in System Settings says so in Layout,</strong> instead of saying macOS won't let Thaw switch it off.</li>
-<li><strong>Undo brings a moved group back whole again.</strong> It used to restore only the batch's ungrouped items.</li>
-<li><strong>Live item pictures update again when their left part changes,</strong> like right-aligned text getting shorter on an item that keeps its width.</li>
-<li><strong>Shift and the arrow keys extend the selection down the Layout window's list,</strong> and a Shift-click no longer selects rows a filter hides.</li>
-<li><strong>A read-only Layout window no longer groups the selection.</strong></li>
-<li><strong>The order you drag the menu bar into is pinned,</strong> even when an app is slow to answer Thaw at that moment.</li>
-<li><strong>Hiding an item from Layout no longer sends Visible items to Always Hidden</strong> after Thaw restarts.</li>
-<li><strong>Items with a countdown, such as Raycast's calendar, stay put.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/jasonericsiegel/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/jasonericsiegel">@jasonericsiegel</a> in <a href="https://github.com/thaw-app/Thaw/issues/1489" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1489/hovercard">#1489</a>.</li>
-<li><strong>Items no longer move at launch or while you log in,</strong> because Thaw waits for the menu bar to settle. Fixed by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/camguillory/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/camguillory">@camguillory</a> in <a href="https://github.com/thaw-app/Thaw/pull/1452" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1452/hovercard">#1452</a>.</li>
-<li><strong>Hidden items no longer collapse</strong> right after you point at them.</li>
-<li><strong>Item pictures are no longer cut off,</strong> including on Macs with a taller menu bar, and f.lux gets its picture.</li>
-<li><strong>Capture Hidden Items is faster</strong> and counts items Native hiding parks. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1488" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1488/hovercard">#1488</a>.</li>
-<li><strong>Layout says when a drag didn't land,</strong> and refused moves point to the right setting.</li>
-<li><strong>Unresponsive apps show an hourglass,</strong> and switched-off system items show their own symbol in Layout and Search.</li>
-<li><strong>Control-click opens a row's menu in the Layout window's list,</strong> as a right click does.</li>
-<li><strong>A selection you clear or change right after a move stays that way</strong> instead of jumping back to the moved items.</li>
-<li><strong>Two same-width items of one app can no longer show each other's picture.</strong></li>
-<li><strong>An item with a changing title is recognized after its app restarts,</strong> even when the old copy was still quitting.</li>
-<li><strong>Capture Hidden Items retakes a picture that is cut off at its left or right edge,</strong> and a cut-off picture can no longer replace a complete one.</li>
-<li><strong>A hidden item's picture is taken where macOS draws it,</strong> not at the spot its app reports, which could cut it off. (<a href="https://github.com/thaw-app/Thaw/issues/1454" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1454/hovercard">#1454</a>)</li>
-<li><strong>Pictures of hidden items survive a restart.</strong> Restarting Thaw could lose all of them, or the saved ones it hadn't loaded yet. Reported by katla on Discord.</li>
-<li><strong>Pictures of hidden items survive an update.</strong> Each update threw them away, so hidden items showed app icons until you captured them again. Thaw now keeps them and replaces each one the next time it can take a new picture.</li>
-<li><strong>Layout keeps your selection when a move is refused or changes nothing.</strong></li>
-<li><strong>A chosen icon now shows.</strong> Choose Icon kept showing Thaw's picture of the item. Automatic goes back to the picture.</li>
-<li><strong>Items that show up late after a restart go back to their place</strong> instead of staying next to Thaw's icon. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1531" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1531/hovercard">#1531</a>.</li>
-<li><strong>Opening a hidden item no longer opens the item next to it,</strong> and moves the pointer only when it has to. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1531" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1531/hovercard">#1531</a>.</li>
-<li><strong>"Move items that don’t fit into Hidden" moves only the items that don't fit.</strong> On a full menu bar it could move most of your Visible items to Hidden.</li>
-<li><strong>Items that don't fit stay in Hidden when you change your layout,</strong> instead of all coming back until macOS runs out of room again.</li>
-<li><strong>Capture Hidden Items says when the menu bar is full,</strong> instead of listing every hidden item as missing a picture.</li>
-<li><strong>Turning off Automatically rehide also stops hides already on their way.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1575" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1575/hovercard">#1575</a>.</li>
-<li><strong>Closing hidden items stops every section's hide timer,</strong> so an old countdown can't close items you reveal later. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1571" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1571/hovercard">#1571</a>.</li>
-<li><strong>Items you reopen with a shortcut no longer close because of an earlier click elsewhere.</strong></li>
-<li><strong>Switching apps no longer hides items you've revealed when you move the pointer back</strong> to the menu bar or the Thaw Bar before they close. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1628" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1628/hovercard">#1628</a>.</li>
-<li><strong>A cancelled click no longer opens the item, leaves the pointer on it or waits for the pointer to stop.</strong> Partly by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1578" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1578/hovercard">#1578</a>.</li>
-<li><strong>Thaw drops far fewer clicks on menu bar items while an app is frozen.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1580" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1580/hovercard">#1580</a>.</li>
-<li><strong>Thaw no longer crashes when two Apple items swap places while one is briefly unnamed.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1576" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1576/hovercard">#1576</a>.</li>
-<li><strong>Native hiding no longer mixes visible items in with hidden ones after an app launches.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/camguillory/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/camguillory">@camguillory</a>.</li>
-<li><strong>Notes in the layout editor's right-click menu are dimmed,</strong> so they don't look like commands.</li>
-<li><strong>Items with a blank name get their picture taken.</strong></li>
-<li><strong>Layout picks up new items when macOS leaves out Thaw's own icon,</strong> and QQ and WeChat keep one item each. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Mujun05/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Mujun05">@Mujun05</a> in <a href="https://github.com/thaw-app/Thaw/issues/1449" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1449/hovercard">#1449</a> and fixed in <a href="https://github.com/thaw-app/Thaw/pull/1450" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1450/hovercard">#1450</a>.</li>
-<li><strong>Capture Hidden Items no longer lists a kept picture as missing</strong> when macOS rebuilds the menu bar. Fixed by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1448" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1448/hovercard">#1448</a>.</li>
-<li><strong>An Apple item that Thaw replaces, such as AirDrop, no longer shows twice</strong> in Layout and the Thaw Bar.</li>
-<li><strong>Thaw's icon can be moved again, and items stop shuffling,</strong> on Macs where macOS ignored where Thaw put its icon and dividers.</li>
-<li><strong>Pictures of hidden items fit again after you narrow the menu bar spacing.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1620" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1620/hovercard">#1620</a>.</li>
-<li><strong>An icon that got much narrower gets its new picture,</strong> such as one that stops showing text. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1620" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1620/hovercard">#1620</a>.</li>
-<li><strong>A cut-off picture no longer replaces a good one</strong> that Thaw loaded from disk. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1620" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1620/hovercard">#1620</a>.</li>
-<li><strong>A hidden item's picture is no longer taken while its icon is still sliding in.</strong> A cut-off one is left out and the item keeps the picture it had.</li>
-<li><strong>Thaw stops retrying a picture that keeps failing.</strong> An item whose picture fails on every refresh is now set aside for 30 seconds.</li>
-<li><strong>An app Thaw hides to make room keeps its picture.</strong> It was thrown away on every refresh, so the Thaw Bar showed the app's icon instead.</li>
-</ul>
-<h4>Thaw Bar</h4>
-<ul>
-<li><strong>Showing a section while the Thaw Bar is open no longer hides it early.</strong></li>
-<li><strong>The Thaw Bar keeps hidden items' pictures after macOS warns that memory is low,</strong> instead of showing app icons until they were captured again. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/na-zar/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/na-zar">@na-zar</a> in <a href="https://github.com/thaw-app/Thaw/issues/1606" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1606/hovercard">#1606</a>.</li>
-<li><strong>App menus keep their place when Always Hidden opens in the Thaw Bar,</strong> and Hidden no longer stays expanded behind the panel.</li>
-<li><strong>One click on Thaw's icon works</strong> when double-click opens Always Hidden and macOS's double-click speed is slow. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/bortolatto-creator/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/bortolatto-creator">@bortolatto-creator</a> in <a href="https://github.com/thaw-app/Thaw/issues/1492" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1492/hovercard">#1492</a>.</li>
-<li><strong>A long click on a Thaw Bar item opens it,</strong> and the arrow keys move the highlight at once.</li>
-<li><strong>The preview shows what the bar shows,</strong> and each display uses its own hover and scroll setting.</li>
-<li><strong>The Thaw Bar no longer resizes and repositions itself many times a second</strong> while the pointer moves over it.</li>
-<li><strong>The Thaw Bar settings stay available when only Always Hidden uses the bar,</strong> and the preview shows that section. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/doublezz10/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/doublezz10">@doublezz10</a> in <a href="https://github.com/thaw-app/Thaw/pull/1566" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1566/hovercard">#1566</a>.</li>
-<li><strong>The template has the Open Always Hidden in the Thaw Bar switch,</strong> as each display does.</li>
-<li><strong>App icons in the Thaw Bar match the size</strong> of the item pictures beside them.</li>
-<li><strong>Thaw stops using the Thaw Bar once macOS's overflow arrow is gone,</strong> also while Thaw's Settings is open.</li>
-</ul>
-<h4>Spaces and profiles</h4>
-<ul>
-<li><strong>A <code class="notranslate">thaw://apply-profile</code> link no longer applies a profile</strong> while Profiles is turned off.</li>
-<li><strong>The profile preview shows what your items look like,</strong> with Layout's pictures and system symbols.</li>
-<li><strong>Renaming or duplicating an old profile no longer starts turning Always Hidden off</strong> on the next apply or Space switch.</li>
-<li><strong>Undo is cleared when a profile applies,</strong> so ⌘Z can't write one profile's old order into another's layout.</li>
-<li><strong>Spaces settings stay after Thaw quits,</strong> and a Space's own look survives a logout.</li>
-<li><strong>Editing the look in a Space with its own look changes that Space.</strong></li>
-<li><strong>Applying a profile keeps shortcuts added since it was saved,</strong> and a new one saved with Always Hidden off turns it off. Older profiles still only turn it on.</li>
-<li><strong>Export All includes scripts and shortcuts,</strong> and a profile's preview lists everything it changes.</li>
-<li><strong>Undoing a new or duplicated profile keeps the profile you're on.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1487" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1487/hovercard">#1487</a>.</li>
-<li><strong>Thaw's list of Spaces updates when a display connects or disconnects.</strong></li>
-<li><strong>Switching Spaces on a second display right after the first is no longer missed.</strong></li>
-<li><strong>A Space indicator that could not start is fully turned off,</strong> so turning it on again starts clean.</li>
-<li><strong>thaw:// reports every per-display setting,</strong> including for a disconnected display.</li>
-<li><strong>Use Template copies the Always Hidden only choice too.</strong></li>
-<li><strong>A profile applied as Thaw starts keeps its order</strong> when some items show up late. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1531" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1531/hovercard">#1531</a>.</li>
-<li><strong>A profile action that arrives after that profile was removed no longer clears another profile’s display or Space association.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1555" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1555/hovercard">#1555</a>.</li>
-<li><strong>Importing profiles no longer assigns one shortcut twice.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1556" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1556/hovercard">#1556</a>.</li>
-<li><strong>Undoing a profile's deletion restores its apply shortcut,</strong> unless another profile took it. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1557" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1557/hovercard">#1557</a>.</li>
-<li><strong>An apply shortcut you clear stays cleared through undo and redo.</strong></li>
-<li><strong>Profile previews no longer list display changes that won't happen.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1572" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1572/hovercard">#1572</a>.</li>
-<li><strong>Reset all settings also clears menu bar looks saved for single Spaces.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1579" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1579/hovercard">#1579</a>.</li>
-<li><strong>Applying a profile keeps your menu bar spacing,</strong> including spacing set with a thaw:// link. Partly fixed by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> in <a href="https://github.com/thaw-app/Thaw/pull/1451" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1451/hovercard">#1451</a>.</li>
-</ul>
-<h4>Search</h4>
-<ul>
-<li><strong>⌘E during a rename keeps the name you're typing,</strong> without a beep. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/doublezz10/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/doublezz10">@doublezz10</a> in <a href="https://github.com/thaw-app/Thaw/pull/1565" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1565/hovercard">#1565</a>.</li>
-<li><strong>Search shortcuts no longer act on an item when the key is meant for another window.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1570" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1570/hovercard">#1570</a>.</li>
-<li><strong>Search shows an item's new name at its next refresh.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1573" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1573/hovercard">#1573</a>.</li>
-</ul>
-<h4>Settings</h4>
-<ul>
-<li><strong>Settings search no longer offers pages for modules you turned off.</strong></li>
-<li><strong>The Shortcuts page no longer shows an empty Profiles tab</strong> while Profiles is turned off.</li>
-<li><strong>A search result that jumps to a row which isn't showing no longer flashes that row later.</strong></li>
-<li><strong>Hide the menu bar opens Displays on its Spaces tab.</strong></li>
-<li><strong>Each permission row has its own search target,</strong> so the jump lands on the one you picked.</li>
-<li><strong>Log rotation rows are left out of search while diagnostic logging is off,</strong> since the rows aren't there.</li>
-<li><strong>The Swap Bar stays off</strong> after an upgrade from a version that called it the Transport Bar.</li>
-<li><strong>Simple Mode mentions double-clicking Thaw's icon only while that shortcut is on.</strong></li>
-<li><strong>Show Samples turns on as soon as a capture sample is saved.</strong></li>
-<li><strong>Buttons in Settings are all one height.</strong></li>
-<li><strong>The Logs and Item list buttons in Tools no longer look turned off.</strong></li>
-<li><strong>About's update rows have the same separators as the other pages.</strong></li>
-<li><strong>App language shows System Default</strong> when you haven't picked a language.</li>
-<li><strong>Recording a shortcut stops when you leave its page,</strong> and Shift-Escape cancels it.</li>
-<li><strong>The Settings window no longer shrinks</strong> right after it opens.</li>
-</ul>
-<h4>Other</h4>
-<ul>
-<li><strong><code class="notranslate">thaw://release-item?bundle=</code> lets go of every item of that app the sender holds.</strong></li>
-<li><strong>Smart rehide no longer skips a click outside the menu bar</strong> while the Thaw icon has no window yet.</li>
-<li><strong>Smart rehide no longer hides items you just revealed</strong> while it checks for an open menu.</li>
-<li><strong>Thaw's memory no longer jumps by about 50 MB</strong> each time you switch apps or show a section with a menu bar shape, tint or shadow on.</li>
-<li><strong>The Thaw Bar preview in Settings no longer holds about 60 MB</strong> for a picture of your wallpaper.</li>
-<li><strong>Thaw restarts itself once when macOS refuses its Accessibility reads at login,</strong> instead of staying unable to see other apps' menu bar items.</li>
-<li><strong>The widget icon is redrawn only when what it shows changes,</strong> which cuts the Widgets module's memory and processor use.</li>
-<li><strong>Turning "Show release notes after an update" off keeps the window closed</strong> after Thaw updates.</li>
-<li><strong>A Mac without a battery draws its widget icon in the menu bar's own ink</strong> instead of as a fixed grey picture.</li>
-<li><strong>Reset Thaw also puts back the widgets switch, the recording alert position and Remember last search,</strong> and forgets a few remembered choices.</li>
-<li><strong>The Widgets and Scripts windows open at full size.</strong></li>
-<li><strong>The capsule border comes back after the Mac wakes.</strong></li>
-<li><strong>Reduce Motion keeps short fades</strong> and no longer pauses the notch panel.</li>
-<li><strong>Setup names the permission it's waiting for</strong> and what you give up without Accessibility.</li>
-<li><strong>Diagnostic logs no longer warn on every layout pass.</strong></li>
-<li><strong>Reset Thaw no longer brings old item pictures back</strong> when a window opens right after it.</li>
-<li><strong>Setup's checkmark bounces when you grant a permission,</strong> not each time the page opens.</li>
-<li><strong>Turning diagnostic logging off no longer leaves a new log file open.</strong></li>
-<li><strong>Show Emoji &amp; Symbols in Thaw's Input menu opens the viewer.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Macador/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Macador">@Macador</a> in <a href="https://github.com/thaw-app/Thaw/issues/1518" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1518/hovercard">#1518</a>.</li>
-<li><strong>What's New opens on the version you have installed,</strong> not the newest release.</li>
-<li><strong>Closing What's New or a Settings page no longer leaks a little memory each time.</strong></li>
-<li><strong>The Split shape shrinks back sooner after hiding.</strong></li>
-<li><strong>Zen Mode stays off when you turn it off during a screen share or call,</strong> until the share or call ends. By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1577" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1577/hovercard">#1577</a>.</li>
-<li><strong>The CPU widget no longer crashes after about 248 days of uptime.</strong> By <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> in <a href="https://github.com/thaw-app/Thaw/pull/1581" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1581/hovercard">#1581</a>.</li>
-<li><strong>Screenshots no longer show the Finder menus you hid</strong> on the desktop.</li>
-<li><strong>Links in the release notes open only over https,</strong> and a Wi-Fi sign-in page can't replace your saved release notes.</li>
-<li><strong>Thaw's Time Machine icon keeps updating</strong> when Time Machine stops answering.</li>
-<li><strong>Option-right-click on empty menu bar space opens Thaw's menu.</strong> On macOS 27.2 a plain right-click there opens Apple's menu instead.</li>
-</ul>
-<h3>Thanks</h3>
-<ul>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Omoeba/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Omoeba">@Omoeba</a> stopped the test suite from resetting your Mac's menu bar spacing (<a href="https://github.com/thaw-app/Thaw/pull/1533" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1533/hovercard">#1533</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/elior-esh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/elior-esh">@elior-esh</a> took on the November review in <a href="https://github.com/thaw-app/Thaw/issues/1529" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1529/hovercard">#1529</a>. They documented every <code class="notranslate">thaw://</code> action and setting (<a href="https://github.com/thaw-app/Thaw/pull/1532" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1532/hovercard">#1532</a>), added tests for the Profiles pages, tips and widgets (<a href="https://github.com/thaw-app/Thaw/pull/1538" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1538/hovercard">#1538</a>, <a href="https://github.com/thaw-app/Thaw/pull/1539" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1539/hovercard">#1539</a>, <a href="https://github.com/thaw-app/Thaw/pull/1541" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1541/hovercard">#1541</a>, <a href="https://github.com/thaw-app/Thaw/pull/1542" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1542/hovercard">#1542</a>, <a href="https://github.com/thaw-app/Thaw/pull/1546" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1546/hovercard">#1546</a>, <a href="https://github.com/thaw-app/Thaw/pull/1548" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1548/hovercard">#1548</a>) and tidied the code behind them (<a href="https://github.com/thaw-app/Thaw/pull/1544" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1544/hovercard">#1544</a>, <a href="https://github.com/thaw-app/Thaw/pull/1545" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1545/hovercard">#1545</a>). They also fixed six weak tests (<a href="https://github.com/thaw-app/Thaw/pull/1550" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1550/hovercard">#1550</a>), moved the Layout list's checkbox sweep out of its page (<a href="https://github.com/thaw-app/Thaw/pull/1551" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1551/hovercard">#1551</a>), fuzzed a missing <code class="notranslate">thaw://</code> route (<a href="https://github.com/thaw-app/Thaw/pull/1552" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1552/hovercard">#1552</a>), ran each package's tests in CI (<a href="https://github.com/thaw-app/Thaw/pull/1553" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1553/hovercard">#1553</a>) and tested the Displays pages (<a href="https://github.com/thaw-app/Thaw/pull/1561" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1561/hovercard">#1561</a>, <a href="https://github.com/thaw-app/Thaw/pull/1564" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1564/hovercard">#1564</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/doublezz10/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/doublezz10">@doublezz10</a> added isolated previews for the Visibility settings and documented them (<a href="https://github.com/thaw-app/Thaw/pull/1567" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1567/hovercard">#1567</a>, <a href="https://github.com/thaw-app/Thaw/pull/1568" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1568/hovercard">#1568</a>).</li>
-<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/Belligerently/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/Belligerently">@Belligerently</a> made the accessibility read test independent of timing (<a href="https://github.com/thaw-app/Thaw/pull/1574" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1574/hovercard">#1574</a>) and tested the Settings pages (<a href="https://github.com/thaw-app/Thaw/pull/1582" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1582/hovercard">#1582</a>, <a href="https://github.com/thaw-app/Thaw/pull/1584" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1584/hovercard">#1584</a>, <a href="https://github.com/thaw-app/Thaw/pull/1586" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1586/hovercard">#1586</a>, <a href="https://github.com/thaw-app/Thaw/pull/1587" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1587/hovercard">#1587</a>).</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.7/Thaw_3.0.0-beta.7.zip" length="13155559" type="application/octet-stream" sparkle:edSignature="RWEbIvS6XM7HLDgCVK75kAC01I+4TQaxtZRUGaSaKWlrkHfyzAEPlcRsN3JVBeaDoe4Px6Ti2c7OJHTCXzDDDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.7/Thaw126-123.delta" sparkle:deltaFrom="123" length="4451566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TMDM+ZDu1R4jmqAjTfP+2EflBvAJ8rJ5g+Y/nZkUaErJjW9qzvPdqMLfDjI6Bw8pOp8NfYvkJ9SnYv5AgbYqDA=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.7/Thaw126-122.delta" sparkle:deltaFrom="122" length="4498294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="42Y83N700ucu/WElk9V9+pkp4RaqKKIsAhndb1tgBkpt/6BktqMSUfAVmvOCoiChgxAcMAorh/GhiSzYlbJzDA=="/>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.7/Thaw126-65.delta" sparkle:deltaFrom="65" length="7882106" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OWZbm434ZheHprnl9tnucU912i69DN3wz24PIn9sjMnrmXcQjY+jPwFJsRkOEK7piJuluhVshMnkw6UuPvBGBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
             <title>3.0.0-beta.3</title>
             <pubDate>Tue, 20 Oct 2026 01:31:03 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.3</link>
@@ -662,16 +334,6 @@
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.3/Thaw112-111.delta" sparkle:deltaFrom="111" length="1958010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8K/lAuIaaDHwusx05gNf89Gg0eNBZnCJgy9DcQvt57YNX0X37BK4G99joOfsQ6w2uIp32Tc8LONKQDiijRLHCg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>3.0.0-beta.1</title>
-            <pubDate>Fri, 02 Oct 2026 02:39:00 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.1</link>
-            <sparkle:version>111</sparkle:version>
-            <sparkle:shortVersionString>3.0.0-beta.1</sparkle:shortVersionString>
-            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.1/Thaw_3.0.0-beta.1.zip" length="9234419" type="application/octet-stream" sparkle:edSignature="Tq+1DAkyW4kHaSMkTzNqNxCgJcuXHhm8xQqUjbX0EtcLM5MRZ5EaV939VEV6XTeBxFkONU3QeLrAhOJFynIQCw=="/>
         </item>
         <item>
             <title>2.2.0-beta.2</title>
@@ -700,7 +362,8 @@
 <li><strong>A trigger no longer leaves the pointer at the top right of the screen</strong> when it shows an item for the app in front.</li>
 <li><strong>No screen recording dot over full-screen apps.</strong> Thaw stops capturing the menu bar while a full-screen app covers it.</li>
 <li><strong>Importing a profile no longer takes its Space or display</strong> from the profile that already uses it.</li>
-</ul>]]></description><enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw_2.2.0-beta.2.zip" length="15441387" type="application/octet-stream" sparkle:edSignature="61S74bZj457JobUakCGGZvJxjofC5iNP5BMH0lOArWocJ6sDlUc8GtNnQYR7JsOjiY1kyISoHQU5yOJYr21QDA=="/>
+</ul>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-beta.2/Thaw_2.2.0-beta.2.zip" length="15441387" type="application/octet-stream" sparkle:edSignature="61S74bZj457JobUakCGGZvJxjofC5iNP5BMH0lOArWocJ6sDlUc8GtNnQYR7JsOjiY1kyISoHQU5yOJYr21QDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/thaw-app/updates/releases/download/2.2.0-rc/Thaw65-64.delta" sparkle:deltaFrom="64" length="1512338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XazOqlCZ1opElOJNmqZu6O32PWdAnQJG63ZpcShLCSYKCPxTAU+MlHOSc4jRvIeXfdAZEuzpuhfccLySRJJwAg=="/>
             </sparkle:deltas>
