@@ -2,6 +2,42 @@
     <channel>
         <title>Thaw</title>
         <item>
+            <title>3.0.1</title>
+            <pubDate>Tue, 15 Dec 2026 11:29:18 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.1</link>
+            <sparkle:version>133</sparkle:version>
+            <sparkle:shortVersionString>3.0.1</sparkle:shortVersionString>
+            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>macOS 27 only · Build 133</strong></p>
+<div class="markdown-alert markdown-alert-warning"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p>Some of Thaw isn't translated yet and shows in English. You can help translate it on <a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a>.</p>
+</div>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Opening a menu bar item through Thaw no longer keeps timing out after one attempt was interrupted.</strong></li>
+<li><strong>The Apply Menu Bar Profile action in Shortcuts no longer reports success when the profile's arrangement could not be applied.</strong></li>
+<li><strong>Applying a profile that restarts apps to change spacing now applies it once, so its scripts no longer run twice.</strong></li>
+<li><strong>Settings no longer shows outdated pictures of menu bar items, or app icons in their place, when you open it.</strong></li>
+<li><strong>The Displays and Thaw Bar pages open on your main display instead of the one whose name comes first.</strong></li>
+<li><strong>The Thaw Bar preview's "Nothing to preview" message is readable on a dark bar in a light Settings window.</strong></li>
+<li><strong>Layout's notice about apps that may still be hidden points to Troubleshooting, not "Tools".</strong></li>
+<li><strong>Settings and the Layout window no longer repeat a section's heading in the line just under it.</strong></li>
+<li><strong>Recording a shortcut takes the keys you press, even ones another Thaw shortcut uses, instead of running that shortcut.</strong></li>
+<li><strong>The microphone and camera alerts, and Thaw's other confirmations, are no longer cut off at the bottom.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pbayer8/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pbayer8">@pbayer8</a> in <a href="https://github.com/thaw-app/Thaw/issues/1861" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1861/hovercard">#1861</a>.</li>
+<li><strong>The microphone alert names the app, not its helper's identifier, when an app records through a helper.</strong> Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/pbayer8/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/pbayer8">@pbayer8</a> in <a href="https://github.com/thaw-app/Thaw/issues/1861" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1861/hovercard">#1861</a>.</li>
+<li><strong>Recording a shortcut such as ⌃F no longer says macOS already uses it when macOS only uses those keys together with the Globe key.</strong></li>
+<li><strong>Menu bar item images are captured again on a Mac started with code signing enforcement turned off.</strong></li>
+<li><strong>Apps that show the Thaw Bar's items through <code class="notranslate">thaw://get-items</code> now hear when you rename one,</strong> so they show the new name.</li>
+<li><strong>Swap and Zen Mode in the Settings window's More menu now act on the menu bar, and the menu shows whether each is on.</strong></li>
+</ul>
+<h3>Thanks</h3>
+<p>Translated on <a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a> by shiQi (smile7pc) into Simplified and Traditional Chinese, and by Dahu-l-Arthropode into French.</p>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.1/Thaw_3.0.1.zip" length="15350310" type="application/octet-stream" sparkle:edSignature="A6Q0XwVqwQexNYrjM2H7H5tKL+ZcM5Kv+QtH5IW1+1utXju/Mp887l8VDCMSPOwkpNdFHJFw7gNh7VFaCQRMCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.1/Thaw133-132.delta" sparkle:deltaFrom="132" length="1232694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QusfS7SuHxDpNTWNDXkU00KHPdlpOteE3xA/9DTHXUQhf0Hfu2HjClPXMSZokgt5ccIEve0AY+4nLlbsI64FDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>3.0.0</title>
             <pubDate>Sat, 12 Dec 2026 01:56:14 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0</link>
@@ -203,7 +239,8 @@
 <li>Patreon: <a href="https://www.patreon.com/c/stonerl" rel="nofollow">https://www.patreon.com/c/stonerl</a></li>
 <li>PayPal: <a href="https://www.paypal.me/tonifoerster" rel="nofollow">https://www.paypal.me/tonifoerster</a></li>
 </ul>
-<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/thaw-app/Thaw/compare/3.0.0-alpha.1...3.0.0">thaw-app/Thaw@<tt>3.0.0-alpha.1...3.0.0</tt></a></p>]]></description>
+<p><strong>Full Changelog</strong>: <a class="commit-link" href="https://github.com/thaw-app/Thaw/compare/3.0.0-alpha.1...3.0.0">thaw-app/Thaw@<tt>3.0.0-alpha.1...3.0.0</tt></a></p>
+]]></description>
             <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0/Thaw_3.0.0.zip" length="15274950" type="application/octet-stream" sparkle:edSignature="XY4SdKIZ0R8jz3BUd7gT2yLXkXVYZi93yPNpAWVcmB3j7Js2MGj+dy7LxdU9uh7eRXHqtY4Az3AM1fsjG53hCQ=="/>
         </item>
         <item>
@@ -321,19 +358,6 @@
             <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.3/Thaw_3.0.0-beta.3.zip" length="10053846" type="application/octet-stream" sparkle:edSignature="7oxED2IdJMBF7Oin+K5pINnpIGnl6oeGMfw/X2YkNItsUkv7+BHObsah1KMwwsZkicduQciLb4nGwLipKouQCA=="/>
-        </item>
-        <item>
-            <title>3.0.0-beta.2</title>
-            <pubDate>Wed, 07 Oct 2026 00:05:26 +0000</pubDate>
-            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.0-beta.2</link>
-            <sparkle:version>112</sparkle:version>
-            <sparkle:shortVersionString>3.0.0-beta.2</sparkle:shortVersionString>
-            <sparkle:phasedRolloutInterval>14400</sparkle:phasedRolloutInterval>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.2/Thaw_3.0.0-beta.2.zip" length="9428898" type="application/octet-stream" sparkle:edSignature="ooXWRc1tXTwZOdDH+bqXSq4Z9dh95wUOAhV3zw0yH8PcmzJycY7s0f0V4OWkq7Op/GPwioOH/Oaz4/HQ3wfvBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.0-beta.3/Thaw112-111.delta" sparkle:deltaFrom="111" length="1958010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8K/lAuIaaDHwusx05gNf89Gg0eNBZnCJgy9DcQvt57YNX0X37BK4G99joOfsQ6w2uIp32Tc8LONKQDiijRLHCg=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>2.2.0-beta.2</title>
