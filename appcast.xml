@@ -103,6 +103,39 @@
             </sparkle:deltas>
         </item>
         <item>
+            <title>3.0.2-rc</title>
+            <pubDate>Mon, 21 Dec 2026 23:31:29 +0000</pubDate>
+            <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.2-rc</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>135</sparkle:version>
+            <sparkle:shortVersionString>3.0.2-rc</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><strong>macOS 27 only · Build 135</strong></p>
+<div class="markdown-alert markdown-alert-warning"><p class="markdown-alert-title"><svg data-component="Octicon" class="octicon octicon-alert mr-2" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg>Warning</p><p>Some of Thaw isn't translated yet and shows in English. You can help translate it on <a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a>.</p>
+</div>
+<h3>Fixed</h3>
+<ul>
+<li>With Thaw's icon turned off, Thaw hides items again after you show them. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/OniNemesis/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/OniNemesis">@OniNemesis</a> in <a href="https://github.com/thaw-app/Thaw/issues/1916" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1916/hovercard">#1916</a>.</li>
+<li>When Thaw can't read an app's menu bar item after the app restarts, the Thaw Bar no longer gets an extra copy of its icon. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/lumamaluma/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/lumamaluma">@lumamaluma</a> in <a href="https://github.com/thaw-app/Thaw/issues/1874" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1874/hovercard">#1874</a>.</li>
+<li>Thaw no longer crashes now and then when another app comes to the front, for example to take a screenshot.</li>
+<li>After a display is disconnected, as when a MacBook's lid is closed, the closed Thaw Bar no longer keeps asking macOS about it, which could make the Mac lag while an app is in full screen. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/HarryWang29/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/HarryWang29">@HarryWang29</a> in <a href="https://github.com/thaw-app/Thaw/issues/1950" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1950/hovercard">#1950</a>.</li>
+<li>A menu bar shape drawn around the icons no longer falls behind the bar when the leftmost icon's app is slow to answer.</li>
+<li>When Thaw can't read its list of profiles, it leaves the list and the profile shortcuts as they are instead of removing the shortcuts and replacing the list.</li>
+<li>After you undo saving a layout into the active profile, new menu bar items are placed by the layout you went back to.</li>
+<li>Turning off Accessibility for Thaw while it is running no longer blocks your keyboard and mouse. Reported by <a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/arcaartem/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/arcaartem">@arcaartem</a> in <a href="https://github.com/thaw-app/Thaw/issues/1930" data-hovercard-type="issue" data-hovercard-url="/thaw-app/Thaw/issues/1930/hovercard">#1930</a>.</li>
+<li>When another app asks Thaw about your menu bar items, Thaw's answer no longer brings that app to the front, which could leave extra copies of its icon in the Dock.</li>
+</ul>
+<h3>Thanks</h3>
+<ul>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/elior-esh/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/elior-esh">@elior-esh</a> brought ThawAX, ThawLayout and PunktoEngine's own files under SwiftLint and split the layout solver by planner (<a href="https://github.com/thaw-app/Thaw/pull/1906" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1906/hovercard">#1906</a>, <a href="https://github.com/thaw-app/Thaw/pull/1907" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1907/hovercard">#1907</a>).</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/yatping/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/yatping">@yatping</a> moved Punkto's decisions out of its app delegate (<a href="https://github.com/thaw-app/Thaw/pull/1939" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1939/hovercard">#1939</a>), corrected its comments and documented <code class="notranslate">UseOrderEngine</code> (<a href="https://github.com/thaw-app/Thaw/pull/1928" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1928/hovercard">#1928</a>), and cleaned up the SonarQube settings (<a href="https://github.com/thaw-app/Thaw/pull/1911" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1911/hovercard">#1911</a>).</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/rodrigomcps/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/rodrigomcps">@rodrigomcps</a> added Thaw's and the permissions' state to Punkto's Copy Details (<a href="https://github.com/thaw-app/Thaw/pull/1933" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1933/hovercard">#1933</a>).</li>
+<li><a class="user-mention notranslate" data-hovercard-type="user" data-hovercard-url="/users/arcaartem/hovercard" data-octo-click="hovercard-link-click" data-octo-dimensions="link_type:self" href="https://github.com/arcaartem">@arcaartem</a> moved the event tap's location type into its own file (<a href="https://github.com/thaw-app/Thaw/pull/1951" data-hovercard-type="pull_request" data-hovercard-url="/thaw-app/Thaw/pull/1951/hovercard">#1951</a>).</li>
+</ul>
+<p>Translated on <a href="https://crowdin.com/project/thaw" rel="nofollow">Crowdin</a> by shiQi (smile7pc) into all 19 languages, by ChartFreak into German, by Corentin Cras-Méneur and DaSNyB into French, by Ryuichi Arafune and Takeshi Nishimura into Japanese, by Max Zhang into Simplified Chinese, by 謝昀捷 into Traditional Chinese, by Adam Konopka into Polish, and by Adrao Apxan into Indonesian.</p>]]></description>
+            <enclosure url="https://github.com/thaw-app/updates/releases/download/3.0.2-rc/Thaw_3.0.2-rc.zip" length="17025408" type="application/octet-stream" sparkle:edSignature="U+1ozkSKaD/FlAQFgTgUubE5jFUqNAobqBqp6/ojjl8iIq9HkiXAr3OSHKS1uloh9+UHfAPWKiMup8Pucf8ZDw=="/>
+        </item>
+        <item>
             <title>3.0.2-beta</title>
             <pubDate>Thu, 17 Dec 2026 20:01:00 +0000</pubDate>
             <link>https://github.com/thaw-app/Thaw/releases/tag/3.0.2-beta</link>
